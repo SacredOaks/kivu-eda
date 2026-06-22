@@ -1,0 +1,33 @@
+KIVU FEVER EDA CHALLENGE
+
+Phase 1
+- Inspect shape, columns, datatypes
+- Find missing values
+- Identify suspicious values
+
+Phase 2
+- Remove duplicates
+- Fix age issues
+- Standardize village and gender values
+- Convert dates
+
+Phase 3
+- Histogram: age distribution
+- Boxplot: age and days_in_hospital
+- Bar charts: district, gender, occupation
+
+Phase 4
+- Line chart: cases over time
+- Which district grows fastest?
+
+Phase 5
+- Scatter plots:
+  distance_to_clinic_km vs days_before_reporting
+  age vs severity_score
+
+Phase 6
+- Correlation heatmap
+- Identify strongest relationships
+
+Final:
+Write a 1-page executive summary with recommendations.

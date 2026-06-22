@@ -1,0 +1,1026 @@
+case_id,village,district,age,gender,occupation,date_reported,symptoms_count,severity_score,days_before_reporting,water_source,vaccinated,hospitalized,recovered,days_in_hospital,distance_to_clinic_km,household_size
+1,Mubende,Ituri,42.0,M,Teacher,Apr 05 2025,2,7.6,13,Borehole,Yes,Yes,Yes,6,30.1,11
+2,Bwera,Ituri,32.0,F,Farmer,Mar 10 2025,7,2.4,15,Borehole,Yes,No,No,0,8.2,3
+3,Lulenga,Ituri,58.0,F,Driver,2025-04-14,6,1.2,15,Tap,No,Yes,No,26,48.5,4
+4,Kasongo,Ituri,46.0,Female,Student,22/05/2025,2,8.5,6,Tap,Yes,Yes,No,7,11.0,1
+5,Bwera,South Kivu,28.0,Male,Farmer,03/05/2025,6,3.7,5,Borehole,No,Yes,Yes,13,26.5,12
+6,Nyota,South Kivu,28.0,F,Farmer,28/02/2025,6,4.9,20,Well,Yes,No,Yes,3,14.9,5
+7,Kibali,South Kivu,19.0,Female,Nurse,23/05/2025,8,3.6,20,Borehole,Yes,Yes,Yes,10,18.6,3
+8,Kibali,North Kivu,39.0,Female,Student,2025-04-10,6,5.1,18,Borehole,Yes,No,No,2,39.4,3
+9,Mubende,South Kivu,36.0,M,Nurse,May 31 2025,7,6.3,17,River,Yes,Yes,Yes,26,2.8,6
+10,Kasongo,Ituri,13.0,Female,Driver,2025-06-05,2,6.5,0,River,Yes,Yes,Yes,12,8.9,3
+11,Mubende,North Kivu,25.0,M,Nurse,Mar 29 2025,2,7.2,20,Tap,Yes,No,No,22,22.3,5
+12,Bwera,North Kivu,30.0,Male,Student,Mar 30 2025,1,2.1,10,Tap,No,No,Yes,3,25.0,12
+13,kasongo,Ituri,47.0,Female,Trader,2025-03-13,5,3.8,10,River,No,No,Yes,18,26.2,11
+14,Nyota,Ituri,16.0,Male,Trader,Jun 05 2025,1,5.9,4,Borehole,Yes,Yes,No,23,9.7,2
+15,,North Kivu,46.0,Female,Student,2025-05-10,1,1.8,9,Well,No,No,No,24,10.2,12
+16,Kibali,Ituri,37.0,Female,Nurse,Jun 09 2025,4,1.4,9,Tap,Yes,Yes,No,25,16.6,5
+17,NYOTA,North Kivu,12.0,Female,Student,2025-03-13,6,8.5,6,River,Yes,No,No,27,18.2,8
+18,Nyota,North Kivu,24.0,M,Driver,2025-03-18,7,3.5,9,Well,No,No,Yes,10,27.4,6
+19,Kibali,Ituri,39.0,M,Nurse,2025-01-15,6,1.7,16,Tap,No,Yes,Yes,9,49.4,5
+20,Nyota,North Kivu,29.0,Male,Driver,May 19 2025,2,8.0,13,River,No,No,Yes,18,10.3,12
+21,Kasongo,North Kivu,50.0,F,Nurse,May 13 2025,4,7.9,18,River,No,Yes,No,5,4.2,5
+22,Kasongo,South Kivu,48.0,Female,Trader,2025-05-11,2,4.2,4,Well,No,No,No,6,6.2,9
+23,Kasongo,South Kivu,39.0, MALE ,Trader,2025-01-05,4,4.0,18,River,No,No,No,20,3.6,11
+24,,Ituri,49.0,M,Farmer,10/03/2025,2,3.8,10,Well,Yes,No,No,11,16.6,6
+25,Bwera,Ituri,47.0,M,Driver,15/01/2025,2,9.0,14,Borehole,No,Yes,Yes,20,23.9,6
+26,Kibali,Ituri,55.0,M,Nurse,May 16 2025,3,2.1,8,River,No,Yes,No,5,35.8,6
+27,Lulenga,North Kivu,40.0,M,Trader,2025-06-18,3,7.9,7,Borehole,Yes,Yes,Yes,21,24.9,9
+28,Mubende,South Kivu,58.0,M,Teacher,10/03/2025,2,5.7,6,Well,Yes,No,Yes,10,21.7,4
+29,,North Kivu,36.0,M,Farmer,21/03/2025,8,3.8,1,River,No,No,Yes,12,25.7,11
+30,Kasongo,South Kivu,30.0,Female,Driver,2025-04-05,6,9.2,14,River,Yes,No,No,25,12.8,11
+31,,Ituri,57.0,M,Student,2025-01-03,1,3.1,5,River,Yes,Yes,No,26,4.3,8
+32,Kibali,South Kivu,27.0,Female,Farmer,Mar 08 2025,4,3.6,11,Tap,No,No,Yes,1,8.5,12
+33,Kibali,South Kivu,,M,Driver,21/04/2025,8,8.2,15,River,Yes,Yes,Yes,5,9.7,10
+34,Bwera,South Kivu,-10.0,Female,Driver,Jun 22 2025,7,9.0,10,Tap,Yes,No,Yes,25,27.2,9
+35,Kibali,North Kivu,24.0,M,Farmer,May 29 2025,1,3.1,9,River,No,No,Yes,12,21.6,9
+36,Bwera,North Kivu,30.0,Male,Driver,Jun 03 2025,6,8.4,17,Well,Yes,No,No,30,43.1,3
+37,Kibali,South Kivu,35.0,Female,Student,Mar 22 2025,7,4.8,3,Tap,Yes,Yes,No,1,11.5,2
+38,Kibali,Ituri,31.0,F,Student,26/03/2025,4,2.1,13,Well,Yes,Yes,No,14,17.2,10
+39,Bwera,Ituri,32.0,F,Trader,2025-01-01,5,5.7,4,Tap,Yes,No,Yes,26,35.3,4
+40,Bwera,Ituri,41.0,Female,Student,21/03/2025,2,4.3,14,Tap,No,No,Yes,24,48.6,4
+41,Bwera,South Kivu,6.0,Female,Nurse,2025-05-14,5,3.6,1,Well,Yes,No,No,23,2.3,8
+42,Lulenga,North Kivu,34.0,Male,Nurse,May 01 2025,2,6.5,5,Borehole,No,No,Yes,5,25.4,3
+43,Lulenga,Ituri,32.0,F,Teacher,2025-05-26,3,2.3,9,Borehole,Yes,No,No,6,24.7,11
+44,Lulenga,South Kivu,39.0,Female,Trader,2025-05-11,2,9.9,7,Borehole,Yes,Yes,No,11,12.5,11
+45,Bwera,Ituri,52.0,M,Trader,2025-01-25,4,3.1,12,River,Yes,Yes,Yes,26,36.5,5
+46,Bwera,South Kivu,,M,Nurse,2025-04-03,8,4.3,2,Borehole,Yes,Yes,Yes,30,31.8,1
+47,Kasongo,South Kivu,43.0,M,Student,2025-03-27,1,,8,River,Yes,No,Yes,28,41.8,1
+48,Kasongo,Ituri,67.0,Male,Student,Mar 17 2025,5,3.9,3,Well,No,Yes,No,6,9.7,9
+49,Bwera,North Kivu,36.0,F,Nurse,2025-04-17,2,7.1,19,Borehole,No,No,No,16,1.3,1
+50,Mubende,South Kivu,27.0,Male,Farmer,Jun 25 2025,5,5.6,15,Tap,No,Yes,Yes,0,11.7,3
+51,Bwera,North Kivu,19.0,M,Farmer,06/06/2025,4,7.2,4,Borehole,No,No,Yes,2,19.6,7
+52,Kibali,Ituri,42.0,M,Teacher,Feb 10 2025,7,9.4,17,Borehole,No,No,No,22,7.3,2
+53,Mubende,Ituri,23.0,Male,Student,03/04/2025,3,9.3,20,Borehole,Yes,Yes,Yes,20,43.9,6
+54,Nyota,South Kivu,30.0,M,Driver,2025-01-07,3,3.3,17,Borehole,No,No,Yes,28,33.2,4
+55,Kibali,North Kivu,38.0,M,Farmer,10/01/2025,3,5.8,12,Borehole,Yes,Yes,No,2,12.5,1
+56,Kibali,Ituri,54.0,Male,Trader,Jan 12 2025,5,1.8,14,Well,No,Yes,Yes,10,44.9,4
+57,Mubende,Ituri,38.0,Female,Driver,2025-05-02,2,,12,Well,No,No,No,14,17.8,3
+58,Lulenga,Ituri,46.0,M,Nurse,17/05/2025,8,7.5,10,Well,No,No,No,28,44.9,10
+59,Mubende,Ituri,38.0,Female,Driver,2025-06-06,2,6.8,12,River,No,No,Yes,2,4.7,11
+60,Kibali,Ituri,40.0,F,Nurse,13/04/2025,2,2.5,10,Well,Yes,Yes,Yes,21,45.0,9
+61,Bwera,Ituri,39.0,Female,Driver,May 12 2025,8,1.0,5,River,No,No,No,21,8.5,5
+62,Kibali,South Kivu,24.0,Female,Teacher,Feb 20 2025,6,5.9,16,River,Yes,No,Yes,17,34.7,1
+63,Bwera,North Kivu,17.0,Male,Student,2025-06-23,4,7.4,5,River,Yes,No,No,5,12.2,5
+64,Mubende,North Kivu,44.0,Female,Teacher,2025-06-09,7,3.9,15,Tap,Yes,Yes,No,24,37.5,4
+65,Mubende,Ituri,49.0,M,Student,2025-02-11,5,6.9,11,Borehole,Yes,No,Yes,9,28.6,11
+66,Lulenga,Ituri,41.0,F,Driver,25/05/2025,5,1.8,12,Well,Yes,No,No,13,18.7,4
+67,Bwera,North Kivu,21.0,Female,Driver,2025-01-11,4,9.8,3,Tap,Yes,No,Yes,11,20.0,2
+68,Nyota,South Kivu,22.0,F,Trader,2025-05-03,3,9.0,2,Well,No,No,No,12,31.7,2
+69,Lulenga,South Kivu,35.0,M,Student,Apr 17 2025,1,6.2,11,Tap,Yes,Yes,Yes,21,24.9,4
+70,NYOTA,South Kivu,56.0,Male,Student,03/01/2025,8,2.8,1,Borehole,Yes,Yes,No,14,36.3,7
+71,Bwera,South Kivu,18.0,Male,Teacher,Mar 09 2025,3,9.5,14,River,No,Yes,Yes,17,47.7,10
+72,Kasongo,South Kivu,42.0,F,Nurse,13/03/2025,3,9.2,9,Borehole,No,No,No,24,18.8,7
+73,Kasongo,South Kivu,42.0,M,Driver,Apr 18 2025,6,9.7,1,Borehole,Yes,No,Yes,1,42.7,4
+74,Kibali,North Kivu,33.0,Female,Trader,Feb 14 2025,5,3.7,20,Well,Yes,Yes,Yes,26,19.6,1
+75,Kasongo,North Kivu,28.0,Female,Nurse,Jun 15 2025,7,2.5,15,River,Yes,Yes,Yes,1,28.1,6
+76,Mubende,North Kivu,47.0,Male,Student,11/03/2025,1,9.4,16,Well,Yes,No,No,27,35.0,11
+77,Kasongo,Ituri,21.0,Female,Teacher,2025-03-20,4,6.5,3,Borehole,No,No,No,18,49.5,8
+78,Mubende,South Kivu,37.0,F,Driver,May 27 2025,7,2.3,1,River,Yes,No,Yes,4,26.2,2
+79,Lulenga,Ituri,40.0,F,Farmer,May 12 2025,1,7.3,16,Tap,No,No,No,24,35.3,9
+80,Kibali,Ituri,, FEMALE ,Farmer,2025-03-26,2,4.2,13,River,Yes,No,No,7,15.0,12
+81,Kasongo,South Kivu,42.0,Male,Farmer,11/06/2025,8,8.8,15,Borehole,No,Yes,Yes,23,45.7,6
+82,Nyota,North Kivu,42.0,Female,Teacher,2025-03-02,5,5.6,17,Borehole,Yes,Yes,No,17,25.3,4
+83,Lulenga,Ituri,43.0,Male,Trader,2025-05-23,7,7.3,7,River,No,No,Yes,5,39.9,10
+84,Mubende,Ituri,52.0,Male,Driver,01/04/2025,4,9.0,20,Well,No,No,No,26,17.2,2
+85,Lulenga,Ituri,23.0,Female,Trader,2025-06-14,3,6.2,19,Tap,No,Yes,Yes,2,2.3,10
+86,Mubende,North Kivu,31.0,M,Trader,15/03/2025,3,5.2,10,Borehole,Yes,No,Yes,22,27.4,1
+87,Nyota,Ituri,45.0,Female,Farmer,2025-05-23,6,1.3,17,Well,Yes,Yes,No,29,2.3,11
+88,Kasongo,Ituri,10.0,M,Nurse,Jan 17 2025,7,8.4,20,River,No,No,No,17,18.3,8
+89,Lulenga,South Kivu,35.0,M,Farmer,Apr 26 2025,2,7.9,9,River,Yes,Yes,No,15,11.2,6
+90,Kibali,Ituri,18.0,M,Farmer,30/04/2025,6,6.6,16,Well,Yes,No,Yes,8,4.7,3
+91,Bwera,North Kivu,35.0,F,Nurse,2025-05-10,4,5.9,1,Tap,No,No,No,29,32.1,9
+92,Nyota,Ituri,25.0,F,Farmer,May 12 2025,4,7.5,3,River,No,No,Yes,13,48.8,11
+93,Mubende,Ituri,4.0,Female,Nurse,06/06/2025,4,8.2,14,Tap,No,No,Yes,14,13.9,12
+94,Mubende,North Kivu,37.0,Female,Farmer,2025-03-28,5,5.0,4,Well,Yes,Yes,Yes,7,4.4,9
+95,Kibali,Ituri,,M,Teacher,19/02/2025,4,4.7,15,Tap,Yes,No,No,3,9.1,5
+96,Mubende,Ituri,47.0,male,Farmer,2025-05-19,3,2.4,6,River,No,Yes,No,14,12.9,2
+97,Nyota,South Kivu,61.0,Male,Student,07/01/2025,1,,14,Tap,Yes,No,Yes,30,14.4,11
+98,kasongo,South Kivu,41.0,Female,Nurse,Apr 28 2025,3,9.6,8,River,No,Yes,No,5,37.0,10
+99,Nyota,Ituri,66.0,M,Teacher,2025-02-20,5,4.8,16,Well,Yes,Yes,No,22,12.8,11
+100,Mubende,South Kivu,50.0,F,Farmer,2025-03-04,6,4.2,2,Borehole,No,No,Yes,4,38.0,10
+101,Lulenga,North Kivu,41.0,M,Nurse,19/03/2025,8,5.3,0,Well,Yes,No,Yes,2,5.3,6
+102,Kibali,North Kivu,46.0,M,Trader,Feb 15 2025,6,5.4,0,Tap,No,No,Yes,14,23.9,1
+103,Kasongo,South Kivu,31.0,Male,Nurse,2025-02-01,4,4.6,11,Borehole,Yes,Yes,Yes,18,31.0,2
+104,Bwera,South Kivu,16.0,Female,Teacher,16/06/2025,3,6.7,19,River,Yes,Yes,Yes,3,2.7,1
+105,Nyota,North Kivu,56.0,Male,Trader,Jun 09 2025,8,5.5,3,Tap,Yes,Yes,No,22,42.9,1
+106,Kibali,Ituri,13.0,Female,Nurse,Mar 04 2025,5,6.9,13,River,Yes,No,Yes,7,8.6,1
+107,Lulenga,North Kivu,37.0,Male,Farmer,2025-02-20,5,1.2,3,River,Yes,No,Yes,17,29.5,10
+108,Kibali,North Kivu,25.0,F,Student,2025-01-21,7,9.5,14,River,Yes,No,Yes,26,29.0,12
+109,Lulenga,North Kivu,58.0,Male,Trader,May 11 2025,8,5.1,10,Well,No,No,No,16,27.5,1
+110,Lulenga,Ituri,16.0,F,Trader,2025-06-17,8,9.5,14,River,Yes,No,Yes,11,19.6,9
+111,kasongo,North Kivu,39.0,M,Teacher,2025-03-06,8,1.6,3,Borehole,Yes,No,Yes,11,16.3,7
+112,Kasongo,North Kivu,25.0,M,Student,Apr 04 2025,8,8.6,1,Borehole,No,Yes,No,4,1.7,8
+113,Lulenga,Ituri,26.0,M,Trader,Mar 27 2025,1,2.1,6,Well,Yes,No,No,29,35.0,9
+114,Bwera,Ituri,47.0,Male,Farmer,Apr 09 2025,4,6.7,9,River,No,Yes,Yes,8,43.9,3
+115,Nyota,North Kivu,47.0,M,Nurse,22/06/2025,6,3.5,12,Tap,No,Yes,No,23,9.3,6
+116,Lulenga,North Kivu,44.0,Male,Trader,04/02/2025,3,7.8,0,River,No,No,No,5,40.4,9
+117,Mubende,Ituri,34.0,M,Nurse,2025-05-15,7,4.3,1,River,Yes,Yes,Yes,24,38.9,5
+118,Mubende,South Kivu,36.0, FEMALE ,Teacher,May 06 2025,2,4.1,4,Well,Yes,Yes,No,26,46.6,8
+119,Bwera,South Kivu,31.0,F,Trader,2025-02-17,7,7.8,11,Tap,Yes,Yes,No,4,37.8,4
+120,Kasongo,Ituri,51.0,Female,Teacher,Jun 03 2025,5,1.9,17,Borehole,Yes,Yes,No,2,45.2,10
+121,Lulenga,Ituri,54.0,Male,Trader,26/04/2025,5,3.9,5,Borehole,Yes,Yes,No,13,44.8,2
+122,Nyota,Ituri,35.0,Male,Student,24/06/2025,1,4.5,5,Well,Yes,No,No,20,1.0,2
+123,Bwera,Ituri,39.0,F,Nurse,Apr 17 2025,8,9.6,14,Borehole,No,Yes,No,24,28.9,8
+124,Nyota,North Kivu,33.0,F,Student,2025-02-18,6,6.7,19,Tap,Yes,No,Yes,28,22.7,8
+125,Mubende,North Kivu,19.0,M,Student,2025-02-26,2,7.1,16,River,No,No,Yes,26,37.7,1
+126,Nyota,Ituri,16.0,F,Teacher,Jun 17 2025,4,8.1,11,Borehole,No,No,Yes,16,39.6,5
+127,Kasongo,South Kivu,34.0,M,Student,10/06/2025,8,1.5,6,River,Yes,No,Yes,13,27.7,3
+128,Nyota,Ituri,21.0,F,Driver,2025-05-10,4,5.0,7,River,Yes,No,Yes,30,44.4,12
+129,Bwera,Ituri,22.0,F,Driver,12/06/2025,5,2.3,3,Borehole,No,Yes,Yes,22,38.2,8
+130,Nyota,North Kivu,30.0,F,Nurse,May 16 2025,1,6.6,2,Tap,No,No,Yes,22,5.5,10
+131,Nyota,North Kivu,38.0,Male,Farmer,2025-03-18,5,1.7,19,Well,Yes,Yes,No,11,41.2,12
+132,KASONGO,South Kivu,27.0,F,Teacher,08/06/2025,4,7.4,1,Borehole,Yes,Yes,No,21,4.5,9
+133,Mubende,Ituri,13.0,Male,Nurse,06/05/2025,4,8.3,11,Borehole,No,Yes,No,25,47.4,5
+134,Nyota,South Kivu,13.0,M,Trader,Feb 26 2025,6,9.9,8,Borehole,Yes,No,No,30,37.8,12
+135,Kibali,South Kivu,24.0,Female,Driver,28/02/2025,8,8.0,7,Tap,No,Yes,No,9,28.1,10
+136,Kasongo,North Kivu,31.0,Female,Driver,15/01/2025,4,4.8,10,Well,Yes,Yes,No,16,45.4,12
+137,,South Kivu,34.0,Male,Nurse,29/04/2025,3,1.1,17,Tap,No,No,Yes,23,23.7,9
+138,Lulenga,North Kivu,19.0,Female,Driver,Feb 26 2025,5,1.5,19,Well,No,Yes,No,7,6.4,3
+139,Bwera,Ituri,39.0,Male,Teacher,2025-05-13,7,7.7,20,River,No,No,Yes,1,29.4,4
+140,Nyota,North Kivu,22.0,Male,Teacher,Jan 13 2025,3,,16,Borehole,No,No,No,17,19.1,10
+141,Bwera,Ituri,45.0,Male,Nurse,2025-02-13,1,3.0,9,Well,No,No,Yes,9,48.2,10
+142,Mubende,North Kivu,28.0,Female,Student,28/02/2025,5,1.1,5,River,Yes,No,Yes,10,48.5,5
+143,Kibali,Ituri,38.0,F,Student,22/01/2025,4,1.7,13,Well,Yes,No,Yes,13,27.9,9
+144,Bwera,North Kivu,35.0,Female,Nurse,2025-05-15,3,9.7,10,Tap,No,Yes,No,9,26.4,4
+145,Kibali,Ituri,56.0,F,Driver,May 10 2025,2,5.1,9,River,No,No,Yes,0,31.6,9
+146,Nyota,North Kivu,49.0,Male,Farmer,01/06/2025,8,6.3,12,Tap,Yes,No,No,8,45.1,6
+147,,North Kivu,67.0,M,Teacher,13/06/2025,1,3.5,17,Borehole,No,Yes,Yes,17,9.8,3
+148,Mubende,Ituri,22.0,Male,Trader,2025-05-14,5,5.2,9,Tap,No,No,No,0,18.0,7
+149,Nyota,Ituri,23.0,F,Trader,13/01/2025,6,9.8,17,Borehole,No,No,Yes,17,49.3,6
+150,Kibali,Ituri,37.0,M,Driver,2025-02-05,6,7.3,4,Borehole,Yes,No,Yes,20,27.0,2
+151,Kasongo,Ituri,49.0,F,Nurse,Mar 17 2025,4,7.2,15,Tap,Yes,Yes,No,17,8.5,6
+152,Kibali,North Kivu,26.0,Male,Trader,27/02/2025,8,9.2,10,River,Yes,Yes,No,22,41.2,8
+153,Mubende,North Kivu,15.0,M,Nurse,Feb 09 2025,4,9.4,20,Tap,Yes,Yes,No,29,43.4,4
+154,Kasongo,North Kivu,62.0,Male,Trader,25/05/2025,2,1.4,11,River,Yes,No,No,5,1.8,11
+155,Mubende,South Kivu,-8.0,F,Student,Jan 01 2025,2,9.9,0,Borehole,Yes,No,Yes,12,7.9,9
+156,Mubende,Ituri,27.0,male,Trader,09/05/2025,8,6.3,20,Well,Yes,No,Yes,4,19.4,9
+157,Bwera,North Kivu,33.0,Female,Farmer,2025-05-21,1,4.7,3,River,No,No,Yes,19,14.0,12
+158,Mubende,Ituri,53.0,M,Teacher,2025-05-24,6,1.5,15,Tap,Yes,Yes,No,21,43.3,3
+159,Kasongo,North Kivu,35.0,M,Student,2025-01-20,1,7.9,4,Borehole,Yes,No,No,30,47.3,7
+160,Kasongo,Ituri,35.0,F,Student,02/06/2025,4,8.6,19,Tap,No,No,No,4,12.7,7
+161,Kibali,South Kivu,18.0,M,Farmer,2025-04-16,5,9.6,11,River,Yes,Yes,No,29,30.5,5
+162,Mubende,North Kivu,32.0,Male,Student,May 23 2025,3,3.1,7,Well,No,No,No,25,33.7,1
+163,Kasongo,South Kivu,11.0,F,Farmer,2025-02-27,8,2.0,1,Borehole,No,No,No,30,33.7,2
+164,Bwera,Ituri,54.0,Female,Farmer,2025-06-17,2,5.7,18,River,Yes,Yes,No,18,38.7,7
+165,Mubende,Ituri,52.0,F,Driver,03/06/2025,6,6.0,16,River,No,Yes,Yes,8,28.3,10
+166,Kasongo,South Kivu,36.0,Male,Farmer,30/04/2025,6,,2,River,Yes,No,Yes,26,20.5,12
+167,Kibali,South Kivu,44.0,F,Nurse,2025-02-11,2,7.3,1,Tap,No,No,No,25,11.0,5
+168,Bwera,North Kivu,,F,Driver,2025-04-06,2,2.2,16,River,Yes,Yes,Yes,29,1.2,12
+169,Kasongo,Ituri,,Male,Teacher,2025-03-22,5,4.5,1,Borehole,No,Yes,Yes,20,22.2,1
+170,Nyota,North Kivu,8.0,Male,Driver,Jan 10 2025,8,9.1,12,Borehole,Yes,No,No,30,17.7,1
+171,Kasongo,North Kivu,57.0,Female,Driver,2025-01-07,5,4.6,6,Tap,Yes,No,Yes,5,31.3,12
+172,Bwera,North Kivu,36.0,Male,Nurse,Feb 28 2025,8,8.8,15,River,Yes,Yes,No,10,47.5,11
+173,Nyota,North Kivu,9.0,Male,Student,May 06 2025,8,5.1,17,Well,No,Yes,Yes,10,49.0,2
+174,Nyota,Ituri,34.0,F,Student,2025-06-25,1,5.4,20,River,No,Yes,No,6,16.8,11
+175,Mubende,South Kivu,15.0,male,Teacher,01/02/2025,8,1.7,0,River,Yes,No,No,2,6.9,5
+176,Mubende,South Kivu,45.0,Female,Teacher,2025-02-27,7,2.2,6,Borehole,Yes,No,Yes,0,8.0,1
+177,Kasongo,Ituri,40.0,M,Farmer,Jun 20 2025,7,2.6,14,River,Yes,Yes,No,4,17.6,7
+178,Nyota,South Kivu,20.0,F,Trader,2025-04-26,6,9.1,5,River,Yes,No,Yes,1,24.0,5
+179,Bwera,Ituri,20.0,M,Teacher,12/05/2025,8,2.7,18,Tap,Yes,Yes,Yes,28,2.5,12
+180,Nyota,North Kivu,42.0,Male,Student,03/05/2025,5,2.5,18,Well,No,Yes,No,15,14.3,3
+181,Mubende,Ituri,33.0,Male,Teacher,2025-03-18,4,2.9,16,Well,Yes,Yes,No,2,18.5,12
+182,Mubende,Ituri,19.0,Male,Farmer,05/01/2025,6,5.5,5,Well,No,No,No,12,34.7,9
+183,Mubende,North Kivu,24.0,Female,Driver,Jun 14 2025,5,8.9,18,Well,Yes,No,No,29,46.1,12
+184,,Ituri,38.0,Female,Farmer,2025-02-14,7,1.5,3,Borehole,Yes,No,Yes,15,14.2,6
+185,Bwera,Ituri,44.0,F,Driver,2025-01-02,5,2.7,8,River,Yes,Yes,Yes,28,10.9,10
+186,Kibali,Ituri,46.0,F,Driver,13/01/2025,3,4.3,6,Tap,No,No,No,7,24.5,4
+187,Lulenga,North Kivu,12.0,Female,Farmer,2025-05-19,3,5.2,8,Borehole,Yes,Yes,No,13,37.5,4
+188,Mubende,Ituri,55.0,Female,Trader,2025-06-02,6,1.3,7,River,Yes,No,No,1,13.0,7
+189,Kasongo,South Kivu,43.0,Male,Trader,Jan 29 2025,7,5.6,18,Well,No,Yes,Yes,6,26.8,3
+190,Mubende,Ituri,39.0,F,Student,Jun 11 2025,2,2.0,14,Tap,No,Yes,Yes,24,22.6,1
+191,Kibali,Ituri,10.0,Female,Trader,Jan 28 2025,2,3.4,18,River,Yes,No,Yes,3,19.2,2
+192,Lulenga,North Kivu,38.0,M,Teacher,06/02/2025,1,1.2,3,River,No,Yes,No,12,16.4,5
+193,Kasongo,South Kivu,25.0,F,Trader,May 19 2025,6,2.1,16,River,No,Yes,No,13,44.6,12
+194,Kasongo,South Kivu,18.0,Male,Driver,26/02/2025,1,6.3,6,Borehole,No,Yes,Yes,16,34.1,12
+195,Kibali,Ituri,34.0,male,Teacher,Jan 20 2025,8,1.8,10,Tap,No,No,Yes,0,27.1,5
+196,Mubende,North Kivu,,Female,Farmer,2025-04-23,4,6.3,10,Well,Yes,Yes,Yes,26,37.4,2
+197,Lulenga,South Kivu,19.0,Female,Trader,27/06/2025,2,3.6,6,Tap,Yes,Yes,Yes,3,18.5,12
+198,Kibali,North Kivu,32.0,M,Farmer,2025-03-18,6,6.8,18,Well,Yes,Yes,No,10,28.8,7
+199,Bwera,Ituri,14.0,F,Driver,13/06/2025,2,1.9,16,Well,No,Yes,No,18,8.1,10
+200,Nyota,South Kivu,43.0,Female,Driver,Jun 25 2025,5,3.2,20,Well,Yes,No,Yes,13,8.5,7
+201,Bwera,South Kivu,26.0,F,Nurse,2025-05-17,6,2.6,11,River,No,Yes,No,2,44.9,12
+202,Lulenga,North Kivu,22.0,F,Student,2025-03-17,7,,9,Well,Yes,Yes,Yes,0,26.5,1
+203,Lulenga,South Kivu,39.0,F,Driver,2025-03-06,4,2.0,9,Borehole,No,No,No,29,20.2,3
+204,Mubende,Ituri,34.0,M,Teacher,01/05/2025,1,9.7,20,Borehole,Yes,No,Yes,26,43.3,6
+205,Nyota,South Kivu,26.0,M,Trader,2025-05-20,2,2.5,11,Well,No,Yes,No,17,33.6,1
+206,Lulenga,Ituri,46.0,M,Student,Jan 16 2025,1,9.4,5,Tap,Yes,No,No,0,28.1,9
+207,Kasongo,South Kivu,9.0,Male,Farmer,2025-03-08,1,7.9,1,River,Yes,Yes,No,19,9.8,12
+208,Mubende,Ituri,43.0,M,Trader,Jun 21 2025,4,3.9,13,Borehole,Yes,No,Yes,2,21.6,3
+209,Lulenga,Ituri,-7.0,M,Teacher,12/03/2025,7,2.0,17,Tap,No,No,No,30,30.7,6
+210,Nyota,North Kivu,35.0,Female,Driver,14/02/2025,6,3.6,5,Well,No,Yes,Yes,6,29.3,8
+211,Nyota,North Kivu,34.0,F,Trader,2025-01-28,7,5.8,6,Borehole,Yes,No,No,6,3.1,12
+212,Bwera,North Kivu,16.0,M,Driver,10/06/2025,7,4.0,2,Tap,Yes,Yes,No,8,7.2,12
+213,Kibali,South Kivu,50.0,Male,Nurse,2025-02-19,8,,1,Tap,Yes,No,No,10,34.2,10
+214,Mubende,South Kivu,26.0,F,Farmer,2025-01-27,1,7.8,13,River,Yes,No,No,9,30.0,4
+215, kibali ,Ituri,-2.0,Male,Student,Mar 31 2025,8,4.1,8,River,No,No,No,29,46.5,6
+216,Nyota,Ituri,23.0,Female,Trader,Jan 27 2025,4,8.5,16,River,Yes,Yes,Yes,13,48.3,3
+217,Kibali,South Kivu,40.0,Male,Student,May 11 2025,6,9.4,19,Borehole,No,No,No,14,9.5,5
+218,Kibali,Ituri,25.0,F,Trader,2025-02-03,3,1.6,8,River,No,Yes,Yes,27,37.2,9
+219,Bwera,Ituri,52.0, FEMALE ,Trader,15/06/2025,8,,3,River,No,No,Yes,30,39.9,6
+220,Kibali,South Kivu,38.0,Female,Farmer,Apr 08 2025,7,2.8,8,Well,No,No,No,8,8.6,2
+221,Kibali,North Kivu,40.0,F,Teacher,May 15 2025,3,7.0,1,River,Yes,No,No,18,26.4,2
+222,Lulenga,North Kivu,28.0,Male,Farmer,03/06/2025,7,4.2,7,Well,Yes,Yes,Yes,7,43.9,12
+223,Kasongo,Ituri,53.0,F,Student,21/06/2025,4,5.0,12,Tap,Yes,No,Yes,24,19.2,12
+224,Kasongo,North Kivu,28.0,Female,Teacher,2025-01-20,6,5.2,16,Tap,No,Yes,No,5,15.4,8
+225,Kasongo,Ituri,35.0,Female,Nurse,2025-04-02,1,3.1,14,Well,Yes,No,No,14,45.0,12
+226,Nyota,North Kivu,60.0, MALE ,Farmer,Mar 13 2025,3,4.5,4,Well,No,No,No,13,27.4,8
+227,Lulenga,Ituri,38.0,Male,Trader,30/05/2025,5,2.1,2,Tap,No,No,No,14,47.0,5
+228,Kibali,North Kivu,46.0,Female,Driver,2025-06-03,2,6.6,15,Well,No,Yes,Yes,5,17.1,10
+229,Nyota,South Kivu,40.0,Female,Teacher,22/02/2025,7,6.6,12,Tap,Yes,Yes,Yes,21,26.9,7
+230,Mubende,South Kivu,28.0,F,Teacher,Jan 26 2025,4,9.0,13,Borehole,No,Yes,No,22,39.5,11
+231,Kasongo,North Kivu,,Male,Driver,09/04/2025,2,3.2,13,River,Yes,No,No,2,37.3,10
+232,Kibali,Ituri,22.0,female,Trader,Apr 06 2025,3,1.3,0,River,Yes,Yes,No,29,28.7,1
+233,Kibali,Ituri,42.0,Male,Trader,Feb 06 2025,3,4.1,4,River,Yes,Yes,Yes,23,41.2,2
+234,Kasongo,South Kivu,40.0,Female,Farmer,Apr 25 2025,2,2.0,17,River,No,Yes,No,28,42.4,5
+235,Lulenga,Ituri,30.0,Male,Nurse,2025-04-03,8,8.2,5,River,Yes,Yes,Yes,19,7.9,11
+236,Mubende,North Kivu,20.0,F,Teacher,2025-04-28,1,3.1,4,Tap,Yes,No,Yes,27,36.3,4
+237,Kibali,North Kivu,48.0,Female,Student,2025-05-08,7,7.2,9,River,No,Yes,No,5,27.4,7
+238,Bwera,Ituri,55.0,M,Teacher,2025-04-04,2,3.3,19,Tap,Yes,No,No,13,17.6,10
+239,Mubende,North Kivu,8.0,Male,Nurse,2025-01-23,7,5.2,5,Well,Yes,Yes,Yes,3,47.4,8
+240,Nyota,South Kivu,57.0, FEMALE ,Teacher,Apr 23 2025,1,2.4,0,Borehole,Yes,No,No,7,29.5,11
+241,Bwera,South Kivu,71.0,M,Farmer,23/05/2025,4,1.2,13,Well,Yes,Yes,No,5,43.7,6
+242,Mubende,North Kivu,36.0,Male,Nurse,May 09 2025,4,9.4,15,River,No,No,No,13,28.5,12
+243,Bwera,Ituri,42.0,M,Trader,Feb 27 2025,4,7.4,7,Borehole,No,Yes,Yes,27,8.1,3
+244,Lulenga,South Kivu,38.0,Male,Nurse,2025-04-22,6,6.2,2,Borehole,No,No,No,9,30.5,10
+245,Mubende,South Kivu,58.0, MALE ,Trader,2025-03-07,4,9.4,10,Tap,Yes,No,Yes,4,46.3,11
+246,Mubende,North Kivu,27.0,M,Student,Apr 07 2025,7,5.1,8,Tap,Yes,Yes,Yes,23,6.1,8
+247,Kasongo,South Kivu,35.0,F,Farmer,11/03/2025,2,6.3,15,Borehole,No,No,Yes,28,20.3,6
+248,Nyota,South Kivu,51.0,Female,Student,Jan 05 2025,5,,12,Borehole,No,Yes,No,25,17.1,11
+249,Lulenga,Ituri,19.0,F,Farmer,16/03/2025,6,5.8,20,Tap,No,No,No,29,46.0,9
+250,Nyota,South Kivu,10.0,F,Farmer,2025-03-01,8,4.1,4,Borehole,Yes,Yes,Yes,20,17.7,11
+251,Kibali,Ituri,,M,Trader,2025-04-04,3,3.0,20,River,Yes,Yes,Yes,13,22.9,7
+252,Lulenga,Ituri,60.0,Female,Teacher,03/05/2025,6,2.3,13,Tap,Yes,No,No,10,9.2,2
+253,Kibali,Ituri,-5.0,F,Teacher,Mar 13 2025,7,9.2,15,Tap,No,No,No,10,18.4,2
+254,Lulenga,North Kivu,34.0,Male,Nurse,2025-01-22,6,6.2,14,Well,No,No,No,27,31.8,5
+255,Kibali,Ituri,30.0,Male,Trader,08/05/2025,8,1.8,0,River,Yes,Yes,No,25,49.8,7
+256,kasongo,North Kivu,-9.0,Female,Farmer,Mar 25 2025,6,5.5,12,Tap,Yes,No,Yes,16,30.0,3
+257,Kibali,North Kivu,35.0,Female,Trader,15/06/2025,8,2.9,2,Tap,No,No,No,14,45.0,3
+258,Nyota,South Kivu,34.0,Male,Trader,2025-03-31,1,2.8,4,Tap,Yes,Yes,Yes,24,9.9,1
+259,Nyota,Ituri,34.0,F,Teacher,2025-04-26,1,6.1,17,Borehole,Yes,No,No,21,3.8,11
+260,Bwera,Ituri,26.0,F,Trader,Mar 30 2025,5,8.0,16,Well,Yes,Yes,Yes,8,22.9,12
+261,Bwera,South Kivu,-4.0,M,Nurse,20/05/2025,8,,6,Well,Yes,No,Yes,23,28.2,9
+262,Lulenga,South Kivu,51.0,M,Nurse,2025-01-21,8,2.4,3,Well,Yes,No,No,27,9.5,12
+263,Nyota,Ituri,13.0,Male,Teacher,Jan 15 2025,6,6.8,13,River,No,No,Yes,19,20.7,11
+264,,North Kivu,23.0,M,Driver,2025-04-19,2,,17,Borehole,No,Yes,No,11,8.2,5
+265,Kasongo,South Kivu,49.0,Male,Trader,23/06/2025,2,1.2,9,Borehole,No,No,Yes,11,11.5,11
+266,Nyota,Ituri,54.0,M,Nurse,2025-06-15,1,3.1,14,Well,No,Yes,No,26,33.8,5
+267,Lulenga,Ituri,27.0,F,Farmer,10/05/2025,2,6.9,18,Borehole,No,No,No,10,12.3,1
+268,Bwera,South Kivu,42.0,Male,Student,19/04/2025,8,1.9,15,River,No,No,Yes,7,12.5,2
+269,Bwera,North Kivu,45.0,M,Farmer,24/06/2025,3,8.5,14,Tap,Yes,Yes,No,9,20.2,12
+270,Lulenga,Ituri,41.0,F,Teacher,2025-02-18,4,7.0,6,Borehole,Yes,No,Yes,1,10.6,5
+271,Lulenga,North Kivu,43.0,F,Driver,Apr 24 2025,4,1.1,13,River,Yes,No,Yes,16,4.7,4
+272,Kibali,South Kivu,30.0,male,Farmer,2025-03-30,2,2.9,18,River,No,Yes,Yes,9,1.8,3
+273,Kasongo,Ituri,39.0,M,Teacher,Jun 28 2025,1,4.8,8,Well,No,Yes,Yes,2,44.7,12
+274,Lulenga,North Kivu,16.0,F,Nurse,2025-06-24,1,8.4,19,Tap,Yes,No,Yes,19,17.4,10
+275,Kasongo,South Kivu,,M,Driver,30/06/2025,1,6.3,17,Well,Yes,No,No,24,13.8,2
+276,Mubende,South Kivu,13.0,Female,Driver,02/05/2025,5,6.6,0,Well,Yes,Yes,No,8,20.8,9
+277,Mubende,North Kivu,3.0,Female,Student,May 01 2025,1,3.7,10,Well,Yes,Yes,Yes,24,47.4,2
+278,Mubende,North Kivu,60.0,F,Nurse,May 07 2025,2,7.9,14,Borehole,Yes,Yes,No,30,7.4,7
+279,Lulenga,North Kivu,34.0,F,Nurse,Feb 12 2025,8,9.1,12,Tap,No,No,Yes,20,40.1,1
+280,Lulenga,Ituri,51.0, MALE ,Student,Feb 07 2025,3,4.8,13,Tap,Yes,No,No,9,1.6,7
+281,,Ituri,39.0,Female,Trader,27/03/2025,4,6.7,15,Tap,No,No,No,15,13.3,4
+282,Nyota,North Kivu,9.0,M,Trader,Feb 24 2025,6,2.3,10,Tap,No,No,Yes,8,41.8,3
+283,Mubende,North Kivu,35.0,Male,Teacher,May 18 2025,3,2.5,3,Well,No,No,Yes,6,14.0,1
+284,Lulenga,Ituri,40.0,Female,Farmer,08/02/2025,2,1.2,5,Well,Yes,No,Yes,8,45.8,5
+285,Kasongo,Ituri,37.0,F,Nurse,14/01/2025,6,3.5,16,Borehole,Yes,Yes,Yes,13,27.9,4
+286,Kibali,North Kivu,20.0,F,Teacher,Mar 24 2025,7,6.9,14,Tap,No,Yes,No,7,41.6,8
+287,Kasongo,South Kivu,38.0,Male,Student,20/03/2025,2,6.4,14,Tap,Yes,No,No,26,33.4,12
+288,,North Kivu,49.0,Male,Trader,2025-03-06,5,2.6,17,Borehole,Yes,Yes,Yes,7,45.8,1
+289,Kibali,South Kivu,7.0,F,Driver,Jun 20 2025,2,5.7,6,Borehole,No,Yes,No,22,2.8,8
+290,Lulenga,Ituri,15.0,female,Trader,May 10 2025,3,2.5,10,Borehole,No,No,No,28,37.0,6
+291,Mubende,South Kivu,37.0,F,Nurse,Mar 10 2025,5,3.2,15,Well,No,Yes,Yes,28,19.8,6
+292,Nyota,North Kivu,23.0,Female,Farmer,2025-06-25,3,3.6,17,River,No,Yes,Yes,5,18.1,6
+293,Kibali,Ituri,20.0,Male,Student,May 02 2025,1,6.1,7,Borehole,No,No,No,12,24.1,2
+294,Kibali,North Kivu,50.0, FEMALE ,Teacher,2025-04-01,4,7.0,13,Borehole,Yes,No,Yes,29,46.9,6
+295,Nyota,Ituri,22.0,M,Teacher,Jun 23 2025,5,1.3,5,Borehole,No,No,Yes,14,13.5,2
+296,Kasongo,Ituri,45.0,M,Farmer,18/03/2025,8,6.4,20,Borehole,No,Yes,Yes,14,3.0,5
+297,Bwera,North Kivu,73.0,Female,Nurse,2025-01-11,2,4.0,9,Well,Yes,Yes,Yes,20,38.7,7
+298,Mubende,South Kivu,33.0,Male,Nurse,Apr 15 2025,2,2.0,6,Well,No,Yes,Yes,21,4.2,11
+299,Bwera,South Kivu,34.0,M,Student,08/06/2025,6,7.2,7,Well,No,No,Yes,20,22.0,10
+300,Kibali,Ituri,61.0,F,Nurse,23/02/2025,2,3.2,5,River,No,No,Yes,5,41.0,10
+301,Kasongo,South Kivu,44.0,F,Driver,28/03/2025,5,3.4,11,River,Yes,Yes,Yes,21,29.7,10
+302,Kibali,South Kivu,49.0,Male,Driver,Apr 19 2025,3,4.2,17,River,Yes,No,Yes,0,5.0,9
+303,Nyota,North Kivu,33.0, MALE ,Nurse,Jan 26 2025,5,2.7,7,Borehole,No,No,Yes,18,27.3,10
+304,Kibali,Ituri,44.0,Female,Nurse,10/03/2025,4,8.9,0,Borehole,Yes,Yes,Yes,16,36.7,2
+305,,North Kivu,43.0,Female,Student,Apr 14 2025,4,7.2,12,River,No,Yes,No,8,42.5,3
+306,Kasongo,North Kivu,51.0,Female,Farmer,2025-01-12,1,3.2,11,Borehole,Yes,Yes,No,18,24.7,6
+307,Nyota,Ituri,,Male,Student,04/05/2025,7,2.6,16,River,No,Yes,Yes,28,28.6,8
+308,Mubende,North Kivu,38.0, FEMALE ,Nurse,2025-03-25,5,,1,River,Yes,No,No,19,2.2,4
+309,Kibali,South Kivu,18.0,M,Driver,Feb 07 2025,8,9.3,20,River,No,No,No,23,48.6,2
+310,Bwera,South Kivu,50.0,M,Teacher,Jan 13 2025,5,9.5,15,Tap,No,Yes,Yes,30,24.0,3
+311,Kibali,Ituri,35.0,F,Trader,May 25 2025,2,3.9,5,Well,Yes,No,Yes,10,41.5,6
+312,Nyota,North Kivu,35.0,Male,Nurse,2025-02-18,3,1.3,2,Well,No,Yes,Yes,9,30.0,1
+313,Bwera,Ituri,28.0,Male,Driver,Jun 14 2025,4,1.7,7,Tap,Yes,Yes,Yes,6,35.0,11
+314,Lulenga,South Kivu,30.0,F,Nurse,Feb 22 2025,2,4.1,12,River,Yes,Yes,Yes,14,36.4,4
+315,Nyota,South Kivu,32.0,F,Farmer,2025-03-04,2,5.9,18,Borehole,Yes,No,Yes,20,39.6,3
+316,Kasongo,South Kivu,28.0,M,Trader,12/02/2025,1,3.9,4,River,Yes,Yes,Yes,26,31.5,2
+317,Nyota,South Kivu,39.0,M,Teacher,May 28 2025,2,3.1,3,Tap,No,No,Yes,14,1.7,3
+318,Mubende,North Kivu,48.0,M,Nurse,03/04/2025,8,8.8,15,River,Yes,No,No,18,1.6,3
+319,Nyota,Ituri,36.0,M,Nurse,2025-04-24,1,9.5,10,Borehole,Yes,No,No,8,40.0,10
+320,Kibali,Ituri,50.0,Male,Teacher,04/02/2025,1,10.0,13,River,No,No,Yes,4,17.9,3
+321,Kasongo,North Kivu,27.0,Female,Nurse,07/01/2025,4,5.3,18,Tap,No,No,Yes,3,31.6,10
+322,Nyota,Ituri,56.0,M,Trader,May 27 2025,3,8.9,16,Borehole,No,No,No,8,49.2,1
+323,Kasongo,Ituri,28.0,F,Trader,2025-05-29,6,4.8,5,Well,No,Yes,Yes,17,37.0,2
+324,Kasongo,North Kivu,56.0,M,Student,Apr 28 2025,3,3.1,1,River,No,No,No,21,6.0,2
+325,kasongo,South Kivu,14.0,F,Student,14/06/2025,3,3.7,3,River,No,No,No,7,12.1,6
+326,Nyota,South Kivu,21.0,Female,Farmer,Jun 09 2025,4,1.4,6,Well,No,Yes,Yes,19,1.4,4
+327,Kasongo,Ituri,34.0,F,Teacher,2025-01-03,2,4.5,13,River,No,No,No,4,34.1,7
+328,Bwera,South Kivu,38.0,F,Teacher,Jun 07 2025,2,3.0,7,Tap,Yes,Yes,No,22,47.5,12
+329,Kasongo,Ituri,49.0,Male,Farmer,20/06/2025,1,9.5,7,River,Yes,No,No,25,23.6,7
+330,Kibali,Ituri,31.0,Male,Farmer,2025-03-17,7,6.5,9,Borehole,No,No,Yes,10,8.8,2
+331,Bwera,Ituri,37.0,Male,Student,2025-03-11,5,6.5,6,Tap,No,No,No,26,25.9,11
+332,Nyota,Ituri,42.0,M,Student,2025-04-17,4,3.1,18,River,No,No,Yes,23,9.2,1
+333,Nyota,South Kivu,25.0,M,Driver,18/04/2025,4,8.0,8,River,Yes,No,Yes,14,17.8,4
+334,Bwera,South Kivu,26.0,Male,Nurse,2025-04-20,5,1.5,15,Well,No,No,Yes,14,48.5,11
+335,Lulenga,South Kivu,56.0,F,Nurse,Jun 27 2025,2,7.3,8,Borehole,No,No,Yes,28,8.1,2
+336,Lulenga,Ituri,26.0,M,Nurse,2025-01-08,3,8.3,19,River,Yes,Yes,Yes,4,11.6,5
+337,Kasongo,South Kivu,38.0,F,Trader,24/06/2025,1,6.3,9,River,No,No,No,28,29.2,12
+338,Mubende,North Kivu,12.0,M,Student,Mar 19 2025,3,1.8,10,Borehole,Yes,Yes,Yes,24,43.9,4
+339,Mubende,North Kivu,25.0,Male,Trader,2025-04-20,3,9.0,17,River,No,No,No,25,47.8,1
+340,Mubende,North Kivu,29.0,female,Trader,2025-03-16,3,8.8,6,River,No,No,No,4,40.6,10
+341,Lulenga,Ituri,44.0,Female,Nurse,2025-06-24,3,1.8,15,Well,Yes,No,Yes,10,20.7,11
+342,Bwera,Ituri,65.0,M,Teacher,2025-06-07,6,4.4,15,River,No,Yes,No,27,13.4,9
+343,Bwera,North Kivu,34.0,Female,Teacher,02/02/2025,2,1.7,13,River,Yes,No,Yes,24,11.4,5
+344,Lulenga,North Kivu,61.0, FEMALE ,Trader,2025-01-08,2,7.1,6,Well,Yes,Yes,Yes,9,4.3,3
+345,Bwera,Ituri,34.0,F,Teacher,2025-03-23,6,5.3,6,River,No,No,Yes,19,29.8,11
+346,Kasongo,Ituri,,F,Teacher,07/01/2025,3,8.4,14,Well,Yes,No,Yes,24,17.7,2
+347,Lulenga,South Kivu,45.0,M,Farmer,15/02/2025,8,3.4,8,River,Yes,Yes,Yes,8,44.0,4
+348,Bwera,South Kivu,62.0,F,Student,2025-02-10,1,8.2,10,Well,No,Yes,No,17,33.1,7
+349,Bwera,Ituri,47.0,Male,Nurse,30/06/2025,6,7.3,4,Well,Yes,No,Yes,11,34.2,10
+350,NYOTA,North Kivu,42.0,M,Student,02/02/2025,2,6.6,19,Borehole,Yes,Yes,Yes,7,37.8,8
+351, kibali ,North Kivu,32.0,M,Driver,03/02/2025,8,4.0,1,Well,No,Yes,Yes,8,37.3,10
+352,Bwera,Ituri,37.0,Female,Farmer,2025-04-07,7,2.4,12,Well,Yes,Yes,No,14,41.0,6
+353,Kasongo,Ituri,35.0,F,Nurse,2025-02-09,8,,19,River,Yes,Yes,No,12,14.7,6
+354,Kasongo,North Kivu,54.0,F,Nurse,31/05/2025,4,6.6,1,Well,No,No,Yes,27,49.1,1
+355,Bwera,South Kivu,14.0,M,Driver,16/02/2025,2,6.7,16,Tap,No,No,No,2,27.2,9
+356,Nyota,Ituri,46.0,F,Student,Jan 26 2025,7,8.0,20,Well,Yes,Yes,No,1,5.8,1
+357,Bwera,South Kivu,38.0,Female,Nurse,2025-05-09,2,9.7,3,Borehole,No,Yes,No,1,17.4,3
+358,Kibali,Ituri,58.0,F,Student,31/01/2025,6,6.7,8,River,Yes,No,No,10,46.6,4
+359,Kasongo,North Kivu,28.0,Female,Nurse,17/05/2025,2,3.7,18,Tap,No,Yes,No,1,35.6,11
+360,Bwera,Ituri,37.0,M,Student,May 03 2025,5,1.6,14,Borehole,Yes,No,No,14,29.3,12
+361,Nyota,North Kivu,52.0,Male,Trader,2025-01-22,3,1.4,9,River,Yes,Yes,Yes,21,43.6,7
+362,Mubende,Ituri,12.0,M,Trader,2025-06-22,5,9.8,6,Well,No,No,No,29,48.5,4
+363,Nyota,South Kivu,26.0,M,Student,17/02/2025,5,7.8,20,Tap,Yes,Yes,No,16,1.7,11
+364,Nyota,North Kivu,40.0,Male,Farmer,May 15 2025,6,1.2,14,Tap,Yes,Yes,Yes,29,16.5,9
+365,Kasongo,Ituri,58.0,M,Trader,24/01/2025,2,7.1,17,Borehole,Yes,No,Yes,1,22.6,7
+366,Lulenga,South Kivu,34.0,Male,Teacher,07/04/2025,7,3.5,3,River,Yes,No,No,23,49.9,12
+367,Kibali,South Kivu,13.0,Male,Student,Jan 25 2025,2,2.5,2,Tap,Yes,Yes,Yes,5,39.8,11
+368,Bwera,North Kivu,2.0,M,Nurse,20/02/2025,4,7.2,19,Borehole,Yes,Yes,Yes,21,11.4,8
+369,Mubende,South Kivu,-7.0,Male,Farmer,08/02/2025,3,6.9,7,Borehole,No,Yes,No,26,14.0,1
+370,Bwera,South Kivu,26.0,Male,Farmer,02/04/2025,4,9.6,17,River,No,No,Yes,9,8.0,9
+371,Kasongo,North Kivu,44.0,Female,Farmer,Feb 17 2025,5,4.8,5,River,Yes,Yes,No,19,32.1,2
+372,Nyota,Ituri,33.0,Female,Teacher,Apr 11 2025,6,4.6,14,Tap,No,No,No,23,14.1,4
+373,Bwera,South Kivu,34.0,M,Teacher,2025-01-18,8,9.0,20,Tap,No,Yes,No,12,11.9,1
+374,Kibali,South Kivu,38.0,Male,Driver,Jun 26 2025,4,2.9,14,Borehole,No,Yes,Yes,28,2.0,12
+375,Mubende,North Kivu,16.0,M,Teacher,Apr 02 2025,6,8.8,19,Borehole,Yes,No,No,24,23.9,7
+376,Bwera,North Kivu,56.0,F,Driver,2025-03-13,5,9.7,1,River,Yes,Yes,No,16,9.7,2
+377,Mubende,Ituri,40.0,Male,Farmer,20/05/2025,1,7.9,4,Borehole,No,Yes,No,19,42.3,7
+378,Nyota,North Kivu,41.0,F,Trader,2025-06-11,6,7.8,6,River,No,Yes,Yes,11,31.5,6
+379,Kibali,Ituri,-2.0,Male,Trader,11/03/2025,8,8.2,2,Borehole,No,Yes,No,18,24.3,5
+380,Mubende,Ituri,45.0,M,Farmer,Apr 15 2025,3,2.1,17,Well,Yes,No,No,10,6.7,4
+381,Kasongo,Ituri,24.0,F,Nurse,09/03/2025,1,2.8,13,River,No,Yes,Yes,28,24.8,9
+382,Bwera,Ituri,62.0,Male,Teacher,Jan 10 2025,5,1.6,0,Well,Yes,Yes,Yes,22,29.3,11
+383,NYOTA,South Kivu,47.0,M,Farmer,02/05/2025,6,3.8,3,Tap,Yes,No,No,2,23.0,6
+384,Mubende,Ituri,25.0,Female,Teacher,2025-04-14,4,1.1,20,River,Yes,No,Yes,17,4.1,5
+385,Lulenga,Ituri,28.0,M,Nurse,2025-03-16,8,6.4,6,Well,Yes,No,No,24,14.9,2
+386,KASONGO,Ituri,-1.0,F,Student,04/02/2025,8,7.3,11,Well,Yes,No,No,6,43.1,4
+387,Bwera,Ituri,20.0,F,Student,2025-03-14,4,3.2,7,Well,Yes,No,No,10,49.3,3
+388,Nyota,North Kivu,34.0,M,Student,06/03/2025,1,2.3,16,Well,Yes,Yes,Yes,15,25.2,12
+389,Kasongo,South Kivu,57.0,Female,Trader,Mar 02 2025,5,6.0,16,Tap,No,Yes,Yes,14,1.0,9
+390,Lulenga,South Kivu,48.0,Female,Driver,04/05/2025,4,3.9,0,River,Yes,Yes,Yes,14,26.1,2
+391,Nyota,North Kivu,31.0,F,Student,Apr 19 2025,3,1.3,19,Borehole,No,Yes,Yes,24,4.4,3
+392,Mubende,South Kivu,-10.0,M,Trader,2025-03-25,7,4.6,20,Well,Yes,Yes,Yes,7,7.1,3
+393,Mubende,North Kivu,61.0,Male,Farmer,04/02/2025,7,8.2,17,Borehole,No,No,No,21,10.4,10
+394,Nyota,South Kivu,44.0,Female,Farmer,2025-01-14,1,2.5,10,River,No,Yes,Yes,7,5.7,10
+395,,North Kivu,55.0,Female,Student,01/02/2025,3,1.3,2,Well,No,Yes,No,13,46.8,8
+396,Lulenga,Ituri,48.0,M,Student,15/06/2025,6,1.5,20,Well,No,Yes,Yes,12,27.3,1
+397,KASONGO,Ituri,45.0,Male,Student,24/03/2025,3,7.4,10,Well,No,No,Yes,3,40.2,5
+398,Nyota,North Kivu,40.0,Male,Nurse,2025-01-04,8,4.1,1,Tap,No,No,Yes,28,40.8,7
+399,Lulenga,Ituri,54.0,Male,Student,2025-04-24,6,5.1,18,Tap,Yes,Yes,Yes,16,32.4,4
+400,NYOTA,North Kivu,37.0,M,Student,Mar 11 2025,5,5.7,5,Well,Yes,Yes,No,24,36.7,4
+401,Bwera,Ituri,25.0,M,Teacher,Mar 12 2025,6,8.8,17,River,Yes,Yes,No,23,11.4,4
+402,Mubende,South Kivu,27.0,M,Driver,Apr 20 2025,3,9.8,19,River,Yes,Yes,Yes,26,17.2,12
+403,Kibali,Ituri,42.0,F,Student,2025-02-13,4,6.9,20,Borehole,No,Yes,Yes,14,25.2,12
+404,Nyota,South Kivu,26.0,Female,Teacher,13/03/2025,2,6.0,14,River,Yes,Yes,Yes,9,36.1,4
+405,Bwera,Ituri,35.0,Male,Driver,2025-03-13,6,2.8,16,Tap,No,Yes,No,7,34.2,1
+406,Nyota,Ituri,36.0,F,Teacher,Apr 24 2025,8,1.6,4,Well,No,No,No,1,2.0,6
+407,Kibali,South Kivu,31.0,F,Farmer,20/05/2025,8,8.8,2,Well,Yes,No,No,21,36.5,6
+408,Kasongo,North Kivu,9.0,Male,Trader,2025-05-10,8,7.7,0,Well,Yes,No,Yes,28,21.6,5
+409,Mubende,South Kivu,16.0,M,Trader,2025-06-15,7,9.9,6,River,No,No,No,18,2.5,5
+410,Kibali,Ituri,13.0,Female,Student,Feb 21 2025,2,8.8,10,Well,Yes,No,Yes,12,29.1,2
+411,Bwera,North Kivu,60.0,Male,Nurse,Apr 21 2025,8,5.4,2,Well,No,Yes,Yes,23,43.7,1
+412,Mubende,North Kivu,28.0,Female,Student,Feb 07 2025,1,9.1,2,Tap,Yes,Yes,Yes,11,21.4,2
+413,Mubende,Ituri,44.0,Female,Nurse,Apr 09 2025,1,9.2,20,Borehole,Yes,Yes,Yes,30,10.9,3
+414,Nyota,South Kivu,11.0,female,Teacher,2025-06-24,6,6.6,7,Well,Yes,No,Yes,26,31.8,4
+415,Nyota,Ituri,25.0,M,Student,06/04/2025,3,7.4,20,Borehole,Yes,No,No,9,45.5,4
+416,Nyota,North Kivu,40.0,M,Trader,Jan 21 2025,4,2.6,9,Tap,No,Yes,Yes,20,12.3,10
+417,Kasongo,Ituri,34.0,Male,Nurse,23/06/2025,1,3.2,12,River,No,Yes,No,25,43.6,9
+418,Mubende,North Kivu,52.0,Male,Trader,30/01/2025,7,5.0,16,Tap,Yes,Yes,No,15,26.0,1
+419,Bwera,Ituri,52.0, MALE ,Trader,18/05/2025,4,2.5,5,Borehole,Yes,No,No,14,19.9,3
+420,Bwera,North Kivu,8.0,M,Nurse,May 17 2025,7,9.7,6,Borehole,Yes,No,No,25,13.3,7
+421,Nyota,North Kivu,15.0,M,Teacher,Feb 09 2025,7,8.0,10,Borehole,Yes,No,No,27,7.0,10
+422,Kibali,Ituri,52.0,F,Teacher,Feb 15 2025,2,9.7,18,Well,No,No,No,15,23.0,5
+423,Nyota,South Kivu,36.0,Female,Nurse,Feb 03 2025,7,4.0,13,Tap,Yes,Yes,No,22,41.5,7
+424,Lulenga,North Kivu,15.0,Male,Teacher,Jan 27 2025,8,4.9,14,Borehole,No,Yes,No,16,12.8,4
+425,Mubende,North Kivu,57.0,F,Farmer,18/01/2025,2,,9,Well,Yes,No,Yes,21,8.8,5
+426,Mubende,North Kivu,47.0,M,Student,Feb 07 2025,8,1.3,19,Well,No,No,Yes,24,37.0,10
+427,Bwera,South Kivu,30.0,Male,Teacher,Mar 30 2025,6,8.6,9,Borehole,No,Yes,No,18,40.4,12
+428,Kasongo,South Kivu,66.0,F,Nurse,25/01/2025,4,6.3,16,Borehole,Yes,Yes,Yes,15,43.5,9
+429,Lulenga,Ituri,31.0,Female,Teacher,07/02/2025,5,3.4,15,Well,No,No,Yes,14,3.3,12
+430,Nyota,Ituri,32.0,M,Farmer,2025-02-15,3,5.8,10,Well,No,Yes,Yes,21,46.9,3
+431,Kibali,North Kivu,,F,Nurse,2025-02-08,7,3.8,10,Well,No,Yes,Yes,1,25.6,7
+432,Lulenga,North Kivu,33.0,M,Driver,2025-01-05,3,1.4,10,Tap,Yes,No,Yes,14,7.8,10
+433,Nyota,South Kivu,48.0,M,Driver,2025-05-24,4,5.1,7,Well,No,No,Yes,11,26.0,6
+434,Nyota,Ituri,40.0,F,Driver,2025-03-09,7,5.4,14,Well,Yes,No,Yes,10,33.5,5
+435,Kasongo,North Kivu,51.0,M,Nurse,2025-03-28,1,2.8,20,Well,Yes,No,Yes,0,33.8,5
+436,Mubende,South Kivu,,M,Driver,2025-03-02,3,9.7,16,River,No,Yes,Yes,21,5.1,5
+437,Kasongo,North Kivu,25.0,Male,Student,2025-01-21,3,8.8,18,Tap,No,No,No,30,9.3,9
+438,Bwera,South Kivu,63.0,M,Student,2025-04-10,5,7.2,8,Borehole,Yes,Yes,Yes,4,42.0,3
+439,Kasongo,North Kivu,37.0,Female,Trader,13/05/2025,7,5.5,3,Well,Yes,Yes,Yes,29,31.1,9
+440,Nyota,South Kivu,,Male,Farmer,2025-02-26,7,8.8,17,Well,Yes,No,Yes,30,28.7,10
+441,Bwera,South Kivu,51.0,F,Farmer,14/02/2025,1,2.9,15,River,Yes,No,Yes,6,33.1,8
+442,Nyota,South Kivu,52.0,M,Driver,07/01/2025,3,4.5,7,Well,Yes,Yes,Yes,3,32.7,5
+443,Kibali,Ituri,39.0,Female,Farmer,Jun 19 2025,6,10.0,3,River,No,Yes,Yes,22,2.9,8
+444,Bwera,South Kivu,23.0,F,Farmer,2025-02-19,1,9.8,10,Well,No,No,No,0,20.6,11
+445,Nyota,South Kivu,39.0,Male,Nurse,2025-01-28,4,6.1,11,River,No,No,No,3,37.1,11
+446,Kibali,North Kivu,41.0,M,Nurse,2025-06-18,2,8.9,13,Tap,No,Yes,Yes,15,20.5,12
+447,Nyota,Ituri,52.0,Male,Student,Feb 16 2025,1,8.3,9,Well,Yes,No,Yes,6,38.2,4
+448,Nyota,North Kivu,16.0,M,Farmer,27/03/2025,8,8.2,16,Well,No,Yes,No,17,22.1,1
+449,Bwera,South Kivu,32.0,Male,Driver,06/01/2025,5,5.9,14,Well,Yes,No,No,14,0.8,1
+450,KASONGO,South Kivu,36.0,F,Driver,Mar 25 2025,6,3.9,3,Tap,Yes,Yes,No,1,18.6,3
+451,Lulenga,North Kivu,58.0,M,Driver,Jan 10 2025,3,4.5,8,Borehole,Yes,Yes,No,3,22.7,9
+452,Nyota,North Kivu,22.0,Female,Student,31/03/2025,6,3.1,14,River,Yes,No,No,0,19.0,4
+453,Nyota,North Kivu,59.0,F,Teacher,Apr 08 2025,1,6.6,6,Well,Yes,No,No,8,23.4,6
+454,Bwera,North Kivu,50.0,M,Farmer,20/04/2025,8,4.4,12,Tap,Yes,Yes,No,17,43.2,12
+455,Kasongo,South Kivu,-2.0,Male,Student,11/06/2025,6,1.2,19,Borehole,No,Yes,No,19,17.4,12
+456,Nyota,Ituri,69.0,Female,Nurse,2025-03-04,2,4.4,5,Well,No,No,No,17,20.2,9
+457,Kibali,North Kivu,50.0,F,Teacher,Mar 15 2025,4,6.5,5,Well,Yes,Yes,No,7,38.4,12
+458,Nyota,Ituri,71.0,Male,Driver,Apr 21 2025,1,8.3,10,Tap,No,No,No,7,36.0,3
+459,Bwera,Ituri,46.0,F,Student,01/01/2025,4,3.2,0,Well,No,No,No,6,46.4,5
+460,Kibali,North Kivu,39.0,Male,Teacher,2025-03-22,5,1.5,19,Well,Yes,No,No,29,46.8,9
+461,Kibali,South Kivu,23.0,F,Teacher,2025-04-05,4,5.4,16,River,Yes,Yes,No,18,13.2,11
+462,Lulenga,North Kivu,30.0,F,Farmer,22/06/2025,8,3.6,16,Tap,No,No,No,29,15.7,9
+463,Bwera,South Kivu,37.0,M,Teacher,Jan 28 2025,2,3.8,16,Tap,No,Yes,No,22,30.7,6
+464,Nyota,South Kivu,55.0,F,Teacher,24/02/2025,2,7.4,3,River,Yes,No,Yes,8,14.0,12
+465,,South Kivu,20.0,Male,Trader,10/02/2025,1,2.6,3,Well,Yes,No,No,5,34.2,12
+466,Kasongo,South Kivu,31.0,M,Farmer,2025-06-14,5,2.6,16,Well,No,No,Yes,2,26.5,10
+467,Kasongo,North Kivu,,M,Farmer,2025-06-07,2,6.1,19,Tap,No,No,Yes,11,13.2,12
+468,Nyota,South Kivu,39.0,F,Trader,2025-03-05,7,9.7,1,Tap,No,Yes,Yes,5,24.4,3
+469,Mubende,South Kivu,-6.0,Female,Nurse,2025-05-14,6,1.4,8,Borehole,No,No,Yes,7,31.8,1
+470,Kibali,Ituri,55.0,Male,Student,02/01/2025,7,9.6,4,River,Yes,No,No,16,30.3,5
+471,Bwera,Ituri,35.0,Female,Student,2025-03-29,2,3.1,9,Borehole,Yes,No,No,30,11.0,2
+472,Mubende,South Kivu,35.0,F,Teacher,2025-04-16,8,6.5,7,Well,No,Yes,Yes,24,20.8,6
+473,Nyota,North Kivu,16.0,M,Trader,20/02/2025,2,8.0,5,Tap,Yes,Yes,No,29,14.1,7
+474,Kasongo,Ituri,24.0,Male,Nurse,09/06/2025,3,8.4,4,River,Yes,No,No,6,21.5,8
+475,Kasongo,South Kivu,24.0,Male,Driver,09/02/2025,6,6.6,15,Tap,No,No,No,12,22.9,10
+476,Kasongo,North Kivu,39.0,M,Trader,Feb 26 2025,7,6.3,2,Borehole,Yes,Yes,No,16,8.8,8
+477,Kasongo,Ituri,44.0,F,Trader,2025-04-27,2,3.0,6,River,Yes,No,Yes,4,5.2,7
+478,,Ituri,41.0,Male,Student,2025-02-22,3,1.2,12,Borehole,Yes,No,Yes,5,32.3,10
+479,Kibali,South Kivu,49.0,F,Trader,Mar 09 2025,1,3.1,13,Well,Yes,No,No,11,19.8,10
+480,Kibali,South Kivu,68.0,F,Teacher,2025-03-16,6,6.4,18,River,Yes,No,No,18,25.1,2
+481,Lulenga,Ituri,22.0,M,Nurse,2025-04-19,8,4.9,17,River,Yes,No,No,22,36.0,5
+482,Lulenga,Ituri,59.0,Male,Farmer,Jun 15 2025,2,7.2,13,Borehole,No,No,Yes,12,49.6,6
+483,Mubende,North Kivu,43.0,Male,Nurse,Apr 14 2025,7,3.5,14,River,Yes,No,No,1,4.4,1
+484,Mubende,North Kivu,59.0,Male,Teacher,12/04/2025,7,1.8,7,River,No,Yes,Yes,2,44.8,8
+485,Kibali,South Kivu,26.0,Female,Teacher,31/01/2025,7,3.0,11,Tap,Yes,Yes,Yes,3,18.1,5
+486,,North Kivu,19.0,Female,Teacher,07/05/2025,2,1.6,11,Well,Yes,Yes,No,6,26.2,8
+487,Kibali,South Kivu,38.0,M,Nurse,06/04/2025,6,8.9,17,Well,No,No,No,6,32.7,11
+488,Nyota,Ituri,11.0,M,Driver,2025-05-01,5,5.8,4,River,No,Yes,Yes,18,16.6,4
+489,Kibali,North Kivu,53.0,Male,Farmer,2025-01-10,2,9.9,1,Borehole,No,No,Yes,7,33.3,3
+490,Kibali,North Kivu,16.0,F,Farmer,31/03/2025,8,6.0,17,River,No,No,No,1,36.7,9
+491,Mubende,Ituri,24.0,F,Farmer,2025-03-31,4,6.1,17,Tap,No,No,No,3,47.9,6
+492,Mubende,South Kivu,34.0,Male,Trader,2025-04-16,1,2.6,7,River,No,Yes,No,20,34.7,5
+493,Lulenga,North Kivu,37.0,Female,Teacher,2025-03-19,5,1.9,3,Tap,Yes,No,No,24,22.8,1
+494,Lulenga,Ituri,13.0,M,Driver,15/04/2025,3,7.8,12,River,Yes,No,Yes,25,17.7,8
+495,Bwera,South Kivu,51.0,Female,Driver,01/03/2025,5,9.3,15,Well,Yes,Yes,No,18,12.1,8
+496,Kasongo,South Kivu,44.0,Female,Teacher,Feb 10 2025,5,4.6,2,River,Yes,Yes,No,7,8.0,10
+497,Nyota,North Kivu,53.0,F,Farmer,2025-03-16,8,5.7,0,Borehole,Yes,Yes,Yes,0,31.4,12
+498,Mubende,Ituri,37.0,M,Farmer,20/04/2025,1,1.8,6,Tap,No,Yes,Yes,27,37.9,3
+499,Mubende,Ituri,37.0,Male,Teacher,Jun 19 2025,3,8.0,4,River,Yes,Yes,No,1,35.6,9
+500,Nyota,Ituri,32.0,Female,Farmer,16/01/2025,8,1.3,10,Well,Yes,Yes,Yes,21,15.5,6
+501,Kibali,North Kivu,23.0,Female,Farmer,01/02/2025,5,1.8,8,Tap,Yes,No,No,23,46.9,1
+502,Nyota,North Kivu,15.0,F,Nurse,19/01/2025,8,6.0,3,Tap,No,No,No,23,15.6,11
+503,Kibali,South Kivu,18.0,Female,Student,18/06/2025,7,6.4,3,River,Yes,No,No,3,26.0,5
+504,Kasongo,North Kivu,2.0,Male,Teacher,2025-05-04,3,9.3,12,Tap,Yes,Yes,No,27,25.1,7
+505,Bwera,South Kivu,36.0,Male,Driver,Jan 06 2025,3,4.4,8,Borehole,No,Yes,No,2,44.0,11
+506,Kasongo,Ituri,33.0,Male,Trader,29/05/2025,2,8.8,17,River,No,No,No,5,40.4,7
+507,Mubende,North Kivu,24.0, MALE ,Student,2025-03-03,2,1.7,9,River,No,Yes,No,26,20.4,12
+508,,North Kivu,49.0,M,Driver,19/03/2025,3,2.6,6,Borehole,No,Yes,No,7,34.9,8
+509,Mubende,North Kivu,35.0,M,Nurse,17/01/2025,1,6.8,0,River,Yes,No,No,4,41.2,8
+510,Kibali,Ituri,34.0,Female,Student,2025-01-16,3,2.2,1,Tap,Yes,Yes,Yes,20,43.2,3
+511,Kibali,South Kivu,34.0,Male,Driver,25/01/2025,4,6.5,5,Borehole,No,Yes,Yes,25,38.4,6
+512,Kasongo,North Kivu,47.0,Male,Teacher,2025-03-12,3,2.6,19,Well,No,Yes,Yes,19,25.4,1
+513,Kasongo,South Kivu,19.0,F,Driver,2025-03-10,1,4.3,1,River,No,Yes,No,20,3.9,6
+514,Mubende,South Kivu,30.0,M,Driver,20/02/2025,3,,0,River,Yes,Yes,No,20,7.2,1
+515,Mubende,South Kivu,35.0,Male,Teacher,21/05/2025,6,9.7,1,Borehole,No,No,Yes,10,21.9,2
+516,Nyota,South Kivu,42.0,F,Nurse,2025-04-18,1,3.8,17,Borehole,No,No,No,17,25.6,7
+517,Bwera,North Kivu,20.0,Male,Nurse,2025-06-18,1,6.8,16,River,Yes,Yes,Yes,13,11.2,3
+518,Bwera,South Kivu,32.0,M,Trader,Mar 25 2025,5,6.6,11,Well,No,No,Yes,23,32.7,12
+519,,North Kivu,31.0,Male,Teacher,May 17 2025,1,1.5,20,Tap,Yes,Yes,No,5,49.7,12
+520,Mubende,South Kivu,57.0,Male,Student,07/01/2025,5,1.5,4,Tap,No,No,No,5,34.9,5
+521,Kibali,South Kivu,25.0,F,Driver,27/04/2025,8,7.2,10,Tap,No,No,Yes,6,3.6,2
+522,Mubende,South Kivu,30.0,F,Student,Jan 11 2025,4,5.6,6,River,No,Yes,No,0,49.8,3
+523,Lulenga,Ituri,41.0,M,Farmer,Feb 17 2025,7,3.8,3,River,No,Yes,No,23,31.4,11
+524,Kibali,South Kivu,52.0,M,Teacher,Jan 21 2025,8,5.7,2,Borehole,Yes,Yes,No,15,21.6,9
+525,Lulenga,South Kivu,14.0,M,Nurse,25/03/2025,8,4.3,0,Borehole,Yes,No,Yes,26,21.0,9
+526,Lulenga,Ituri,31.0,M,Farmer,Feb 08 2025,1,8.4,13,Borehole,No,Yes,No,12,36.8,8
+527,Lulenga,South Kivu,26.0,Male,Nurse,2025-03-22,4,1.2,13,Tap,Yes,No,No,12,13.4,4
+528,Bwera,South Kivu,-3.0,F,Driver,Apr 10 2025,1,7.8,17,Borehole,No,Yes,No,7,7.3,4
+529,kasongo,Ituri,12.0,Male,Teacher,Jan 04 2025,2,1.1,2,Tap,No,Yes,Yes,24,12.4,11
+530,Lulenga,Ituri,37.0,M,Farmer,14/01/2025,3,9.8,13,Borehole,Yes,Yes,No,20,40.2,3
+531,Bwera,North Kivu,34.0,Male,Trader,22/03/2025,7,2.0,2,Tap,No,Yes,No,10,27.6,10
+532,Lulenga,Ituri,43.0,Female,Teacher,2025-01-11,7,5.1,7,Well,No,Yes,No,24,42.3,8
+533,Bwera,South Kivu,34.0,Female,Teacher,2025-02-08,3,2.4,14,Tap,No,Yes,Yes,10,16.6,3
+534,Bwera,North Kivu,21.0,Female,Driver,20/03/2025,8,7.6,7,River,No,No,No,18,24.1,5
+535,Mubende,South Kivu,14.0, FEMALE ,Nurse,2025-02-15,6,5.1,3,Well,No,Yes,Yes,16,39.4,8
+536,Kasongo,South Kivu,10.0,F,Farmer,Jun 07 2025,4,9.0,7,Well,Yes,No,No,17,47.8,9
+537,Kasongo,South Kivu,24.0,Male,Teacher,15/05/2025,3,7.2,18,Borehole,Yes,No,Yes,23,22.2,7
+538,Kibali,Ituri,50.0,F,Nurse,Jun 29 2025,6,3.3,15,Well,Yes,No,Yes,13,42.1,8
+539,Lulenga,North Kivu,67.0,Male,Nurse,2025-05-22,5,6.9,7,River,No,No,No,3,44.8,2
+540,Kibali,Ituri,25.0,F,Nurse,2025-06-29,2,6.7,2,Tap,No,No,No,8,30.9,7
+541,Nyota,North Kivu,35.0,M,Farmer,May 14 2025,8,2.4,19,River,Yes,Yes,Yes,29,37.0,7
+542,Nyota,Ituri,23.0,Female,Driver,20/06/2025,5,5.6,19,Well,No,Yes,No,15,34.2,7
+543,Kibali,Ituri,29.0,Male,Teacher,07/06/2025,5,1.6,14,Borehole,No,No,Yes,2,1.1,10
+544,Kibali,Ituri,37.0,Female,Nurse,Mar 13 2025,4,9.6,17,River,Yes,No,Yes,19,37.0,5
+545,Bwera,South Kivu,14.0,Male,Teacher,May 06 2025,6,4.1,14,Tap,Yes,No,Yes,19,38.8,2
+546,Kasongo,Ituri,20.0,Male,Nurse,2025-05-17,8,7.0,16,Borehole,Yes,Yes,No,27,9.7,3
+547,Bwera,North Kivu,52.0,Female,Nurse,11/05/2025,5,3.4,11,River,Yes,Yes,No,16,1.5,1
+548,Lulenga,North Kivu,45.0,Male,Driver,Feb 25 2025,6,1.7,13,Tap,No,No,Yes,28,48.4,2
+549,Mubende,South Kivu,49.0,Male,Teacher,2025-03-23,3,6.6,4,River,No,Yes,No,26,19.4,3
+550,Kibali,Ituri,23.0,Male,Student,2025-01-15,2,2.9,17,River,No,No,Yes,17,6.5,10
+551,Kasongo,North Kivu,54.0,M,Farmer,2025-04-23,3,6.8,16,Borehole,No,Yes,Yes,24,26.7,3
+552,Lulenga,Ituri,43.0,F,Student,Jun 07 2025,5,1.4,3,Well,Yes,Yes,Yes,13,48.4,4
+553,NYOTA,North Kivu,25.0,Female,Driver,2025-03-15,5,9.8,14,Well,Yes,No,Yes,19,30.3,1
+554,Mubende,North Kivu,48.0,F,Driver,Jan 17 2025,6,6.2,6,Well,Yes,No,Yes,21,37.5,12
+555,Kasongo,South Kivu,43.0,Male,Driver,25/01/2025,5,2.2,5,River,No,No,No,3,17.2,6
+556,Mubende,South Kivu,51.0,Female,Driver,May 23 2025,2,9.4,0,River,Yes,Yes,No,3,11.6,3
+557,Kasongo,Ituri,19.0,M,Teacher,Jun 30 2025,2,,18,River,Yes,Yes,No,28,30.8,6
+558,Bwera,North Kivu,5.0,M,Farmer,2025-04-18,2,9.5,17,Well,Yes,No,No,30,12.4,7
+559,Kasongo,Ituri,31.0,Male,Farmer,23/06/2025,7,9.0,5,Borehole,Yes,Yes,Yes,8,32.5,9
+560,Bwera,South Kivu,30.0,Male,Trader,2025-04-12,7,3.6,12,Well,No,Yes,Yes,1,40.9,10
+561,Nyota,South Kivu,32.0,Female,Student,2025-01-19,8,,6,Tap,No,Yes,Yes,28,23.3,5
+562,,Ituri,39.0,Male,Student,Mar 05 2025,5,8.6,14,Well,No,No,Yes,20,36.6,10
+563,Kasongo,North Kivu,44.0,Male,Farmer,17/02/2025,5,2.6,15,Well,No,Yes,No,25,27.5,12
+564,Kibali,South Kivu,52.0,M,Student,Jun 13 2025,7,,17,Borehole,Yes,Yes,No,23,46.9,4
+565,Mubende,Ituri,40.0,F,Trader,2025-04-01,7,8.4,14,Tap,No,Yes,Yes,15,11.1,3
+566,Lulenga,Ituri,25.0,Male,Trader,Apr 22 2025,5,5.6,16,Borehole,Yes,Yes,No,20,42.1,4
+567,Bwera,Ituri,39.0,Male,Nurse,Feb 10 2025,1,6.3,5,Tap,Yes,Yes,Yes,12,25.7,11
+568,Kasongo,North Kivu,60.0,Female,Student,2025-05-24,6,3.7,15,Well,No,No,Yes,22,28.5,10
+569,Bwera,North Kivu,46.0,M,Farmer,24/06/2025,8,6.7,3,Well,No,No,No,9,38.2,10
+570,Bwera,Ituri,40.0,Male,Teacher,2025-03-29,5,2.4,16,Borehole,Yes,No,No,7,23.3,11
+571,Kibali,Ituri,31.0,M,Driver,Apr 25 2025,4,,18,River,Yes,No,Yes,1,10.6,10
+572,Nyota,North Kivu,22.0,Female,Nurse,Jan 28 2025,2,6.0,2,Tap,Yes,Yes,Yes,6,36.8,10
+573,Bwera,North Kivu,17.0,Female,Nurse,2025-06-01,8,4.2,9,Well,Yes,No,Yes,26,39.3,3
+574,Kibali,Ituri,41.0,Female,Trader,22/03/2025,1,6.0,1,Borehole,No,No,Yes,16,0.8,6
+575,NYOTA,Ituri,23.0,F,Nurse,24/03/2025,4,9.6,2,Borehole,No,Yes,Yes,11,18.7,1
+576,kasongo,South Kivu,44.0,Male,Farmer,2025-02-11,5,3.9,3,River,No,No,No,20,7.9,7
+577,Bwera,Ituri,45.0,M,Driver,03/06/2025,5,10.0,9,River,No,No,No,27,18.7,5
+578,Lulenga,North Kivu,29.0,Male,Student,18/06/2025,1,5.0,19,Tap,Yes,Yes,Yes,24,36.2,5
+579,Nyota,North Kivu,38.0,F,Trader,Mar 21 2025,2,4.5,5,River,Yes,Yes,No,19,20.9,1
+580,Kibali,South Kivu,48.0,Male,Nurse,May 25 2025,3,7.3,17,Tap,Yes,Yes,Yes,1,0.7,3
+581,Bwera,Ituri,12.0,F,Trader,28/06/2025,6,8.1,15,Tap,Yes,No,Yes,11,5.1,7
+582,Kibali,Ituri,53.0, MALE ,Teacher,Apr 26 2025,6,6.3,2,Tap,Yes,No,Yes,27,24.3,8
+583,Mubende,Ituri,26.0,Female,Student,05/04/2025,4,6.2,19,River,Yes,Yes,Yes,25,28.3,10
+584,Kibali,South Kivu,37.0,M,Student,05/01/2025,8,6.0,14,Well,No,No,Yes,25,30.4,6
+585,Mubende,Ituri,50.0, FEMALE ,Nurse,08/02/2025,6,3.4,1,Well,Yes,Yes,No,21,41.3,4
+586,Mubende,Ituri,43.0,Female,Driver,12/05/2025,5,5.5,11,River,Yes,Yes,Yes,26,4.3,5
+587,Nyota,South Kivu,32.0,F,Driver,2025-05-02,4,8.1,9,Tap,Yes,Yes,No,19,35.5,11
+588,Bwera,Ituri,28.0,Female,Nurse,Feb 26 2025,5,8.1,14,Well,Yes,Yes,No,27,26.1,4
+589,Bwera,Ituri,17.0,F,Teacher,2025-05-16,8,4.0,14,River,No,Yes,No,26,22.0,6
+590,Kibali,Ituri,32.0,M,Trader,22/03/2025,1,1.8,18,Well,Yes,No,No,24,11.4,6
+591, kibali ,North Kivu,57.0,F,Trader,Apr 24 2025,7,10.0,2,Borehole,No,No,No,19,46.7,10
+592,Bwera,South Kivu,44.0,M,Nurse,Apr 28 2025,2,6.8,4,Well,Yes,Yes,No,25,21.4,12
+593,Lulenga,South Kivu,53.0,Male,Student,21/03/2025,1,2.1,11,Borehole,No,Yes,Yes,0,20.8,5
+594,Bwera,South Kivu,43.0,F,Trader,May 15 2025,5,,20,River,Yes,No,Yes,22,19.5,12
+595,,South Kivu,63.0,F,Trader,Apr 20 2025,4,2.7,8,Tap,Yes,No,Yes,21,18.4,1
+596,Kasongo,Ituri,58.0,F,Trader,May 18 2025,6,4.0,20,Tap,Yes,Yes,Yes,20,1.8,1
+597,Mubende,North Kivu,37.0,Female,Driver,Jan 11 2025,7,3.7,19,Well,No,No,Yes,30,47.1,10
+598,NYOTA,North Kivu,8.0,Female,Nurse,14/01/2025,8,3.3,13,Tap,No,No,Yes,6,21.8,10
+599,Kibali,Ituri,42.0,M,Nurse,Jan 21 2025,2,5.1,14,River,No,Yes,Yes,17,24.4,3
+600,Lulenga,North Kivu,27.0,Male,Driver,01/01/2025,7,2.2,4,Well,Yes,No,No,24,4.5,1
+601,Kasongo,Ituri,34.0,F,Student,2025-03-10,6,4.9,9,Tap,Yes,No,Yes,14,36.6,5
+602,Kibali,South Kivu,61.0,M,Teacher,29/03/2025,7,7.9,10,Tap,No,Yes,No,24,8.4,6
+603,Kasongo,South Kivu,20.0,F,Farmer,2025-06-27,5,7.8,8,Tap,Yes,Yes,Yes,29,33.0,9
+604,Kibali,South Kivu,39.0,Male,Trader,22/02/2025,4,9.6,1,Well,Yes,Yes,No,3,3.9,9
+605,Kibali,North Kivu,33.0,M,Nurse,2025-05-28,5,3.4,1,River,No,No,No,9,12.7,8
+606,Bwera,North Kivu,31.0,M,Driver,11/06/2025,3,9.2,4,Borehole,Yes,Yes,Yes,17,12.9,8
+607,Kibali,North Kivu,48.0,F,Student,Jan 02 2025,4,5.0,1,Tap,No,No,No,22,38.9,4
+608,Kibali,North Kivu,22.0,Male,Student,07/03/2025,3,1.6,19,Borehole,Yes,Yes,Yes,8,24.6,3
+609,Mubende,North Kivu,-1.0,Female,Driver,2025-06-17,7,4.1,20,Well,No,Yes,Yes,14,45.0,2
+610,Lulenga,North Kivu,48.0,Male,Teacher,Feb 20 2025,3,1.2,14,Well,No,No,No,21,33.4,6
+611,Mubende,Ituri,36.0,Female,Teacher,Apr 17 2025,2,9.4,3,Tap,Yes,Yes,Yes,17,3.1,12
+612,Kasongo,Ituri,42.0,F,Teacher,Jan 15 2025,2,4.8,5,Borehole,No,No,Yes,30,13.4,2
+613,Nyota,Ituri,,Female,Teacher,Jun 07 2025,5,2.8,20,River,No,No,No,0,28.5,4
+614,Mubende,Ituri,16.0,Male,Farmer,2025-05-14,3,5.2,0,Well,Yes,No,No,23,48.6,9
+615,Nyota,South Kivu,10.0,Male,Driver,23/02/2025,7,2.0,19,Well,Yes,No,Yes,27,8.0,7
+616,Lulenga,North Kivu,52.0,Male,Teacher,Jan 19 2025,8,3.0,4,Borehole,No,No,Yes,3,12.9,7
+617,NYOTA,Ituri,38.0,Male,Trader,May 07 2025,7,5.7,18,Borehole,No,Yes,No,0,6.2,7
+618,Nyota,South Kivu,52.0,M,Teacher,04/03/2025,3,8.7,4,Tap,Yes,No,Yes,13,36.3,2
+619,Mubende,Ituri,37.0,M,Student,2025-04-04,4,5.9,11,River,No,Yes,No,5,4.5,6
+620,Mubende,South Kivu,29.0,M,Trader,Jun 02 2025,5,5.1,19,Well,Yes,Yes,No,17,24.5,6
+621,kasongo,South Kivu,41.0,female,Nurse,Jan 16 2025,3,5.2,8,Tap,No,Yes,Yes,2,20.9,3
+622,Bwera,North Kivu,48.0,Male,Driver,24/02/2025,5,6.9,8,Tap,Yes,No,No,2,27.5,5
+623,Lulenga,North Kivu,35.0,M,Trader,Apr 10 2025,8,8.3,7,Well,No,No,No,23,23.2,12
+624,Lulenga,North Kivu,24.0,M,Nurse,Feb 27 2025,5,1.5,5,River,Yes,Yes,No,13,39.4,5
+625,Lulenga,Ituri,25.0,Male,Student,2025-05-11,3,2.5,3,River,No,No,No,15,16.8,6
+626,Lulenga,North Kivu,23.0,Female,Student,2025-02-10,8,7.8,1,Tap,Yes,No,No,24,26.2,2
+627,Kasongo,North Kivu,39.0,Male,Farmer,Jan 14 2025,3,8.9,20,Tap,No,Yes,Yes,24,43.6,10
+628,Kibali,South Kivu,31.0,F,Trader,Feb 21 2025,4,3.1,18,Borehole,Yes,Yes,Yes,15,22.8,11
+629,,South Kivu,48.0,F,Farmer,2025-03-07,3,5.8,12,Tap,Yes,Yes,Yes,8,25.1,1
+630,Kasongo,South Kivu,33.0,Male,Trader,2025-03-15,4,1.9,7,River,Yes,Yes,Yes,15,33.0,12
+631,Lulenga,North Kivu,28.0,Female,Teacher,21/01/2025,8,8.0,7,Tap,Yes,No,No,20,48.2,6
+632,Bwera,South Kivu,52.0,F,Teacher,2025-05-05,3,2.8,11,River,Yes,No,Yes,0,26.4,3
+633,Lulenga,South Kivu,48.0,M,Driver,2025-05-06,4,6.2,15,Tap,No,No,Yes,20,31.9,11
+634,Kasongo,South Kivu,24.0,F,Nurse,2025-04-05,6,8.2,7,Tap,No,No,Yes,7,20.1,2
+635,Kasongo,Ituri,36.0,Male,Student,Feb 27 2025,3,2.4,10,Borehole,Yes,No,No,24,34.9,4
+636,Lulenga,Ituri,47.0,M,Teacher,17/04/2025,1,8.1,1,River,No,No,No,20,16.2,9
+637,,South Kivu,,F,Student,Jun 23 2025,8,2.7,13,River,No,No,No,24,44.8,10
+638,Lulenga,South Kivu,28.0,Male,Teacher,May 09 2025,6,6.9,13,Borehole,No,No,No,8,8.0,3
+639,Nyota,South Kivu,65.0,Male,Trader,2025-03-28,4,1.8,18,Borehole,No,No,No,17,44.2,6
+640,Nyota,Ituri,18.0,Male,Trader,Jun 16 2025,6,8.2,17,Well,No,No,Yes,30,25.5,1
+641,Bwera,South Kivu,33.0,Male,Nurse,2025-05-21,4,9.9,3,Well,No,Yes,No,29,33.6,11
+642,Nyota,Ituri,41.0,Female,Teacher,2025-03-01,7,6.7,15,Well,Yes,Yes,Yes,29,8.7,2
+643,Nyota,North Kivu,32.0,Female,Nurse,08/06/2025,5,2.5,13,Borehole,No,No,No,2,1.1,12
+644,Bwera,South Kivu,49.0,F,Driver,Jun 02 2025,4,6.0,8,Borehole,Yes,Yes,Yes,18,26.6,9
+645,Kibali,North Kivu,43.0,M,Trader,04/03/2025,7,1.7,5,Tap,Yes,No,No,24,36.7,6
+646,Nyota,South Kivu,39.0,Female,Teacher,Jun 08 2025,3,2.7,3,Tap,No,Yes,Yes,13,43.0,7
+647,Kibali,North Kivu,37.0,F,Farmer,2025-02-22,5,7.4,19,Well,No,Yes,Yes,23,16.1,1
+648,Nyota,South Kivu,54.0,F,Farmer,10/03/2025,8,5.2,7,Tap,No,Yes,Yes,8,41.2,5
+649,Kibali,North Kivu,3.0,F,Farmer,16/04/2025,2,5.4,0,Tap,No,No,Yes,14,41.5,5
+650,kasongo,North Kivu,25.0,Male,Teacher,May 13 2025,4,4.0,15,Tap,Yes,No,Yes,29,9.1,2
+651,Kibali,South Kivu,47.0,Male,Teacher,2025-05-04,3,,3,River,Yes,No,Yes,30,12.4,9
+652,Mubende,South Kivu,43.0,F,Teacher,04/02/2025,6,2.3,2,Borehole,Yes,Yes,No,18,17.7,10
+653,Mubende,Ituri,59.0,M,Driver,Jun 12 2025,2,6.9,10,Tap,No,Yes,Yes,26,31.2,3
+654,Kasongo,South Kivu,30.0,M,Driver,May 25 2025,7,4.2,6,Tap,No,Yes,Yes,9,42.2,3
+655,Lulenga,North Kivu,41.0,Male,Trader,Feb 09 2025,4,6.7,20,River,Yes,No,No,17,6.8,12
+656,Kibali,North Kivu,34.0,M,Farmer,Mar 15 2025,3,7.1,0,Borehole,No,Yes,Yes,23,16.6,11
+657,Lulenga,Ituri,28.0,F,Farmer,2025-05-15,1,2.6,3,Borehole,No,No,No,26,42.9,1
+658,Bwera,North Kivu,38.0,Female,Driver,2025-02-02,6,3.0,11,Borehole,Yes,No,No,8,41.9,4
+659,Nyota,South Kivu,48.0,Male,Farmer,Feb 25 2025,5,7.2,17,Tap,No,No,Yes,15,25.9,1
+660,Nyota,South Kivu,14.0,F,Teacher,2025-05-14,4,3.7,4,Well,No,No,No,13,11.0,5
+661,Lulenga,South Kivu,42.0,F,Nurse,Apr 04 2025,7,8.8,16,River,No,No,Yes,14,38.4,6
+662,Mubende,North Kivu,37.0,Female,Teacher,Mar 16 2025,3,8.1,14,Borehole,Yes,Yes,Yes,14,33.4,3
+663,Lulenga,North Kivu,-4.0,Male,Nurse,Mar 16 2025,1,7.0,14,Tap,No,No,Yes,22,28.2,4
+664,Nyota,Ituri,31.0,M,Nurse,29/03/2025,6,2.0,10,Well,No,No,No,22,22.6,5
+665,Kasongo,South Kivu,51.0,F,Farmer,08/06/2025,2,5.9,20,Well,No,Yes,No,6,19.3,1
+666,kasongo,North Kivu,33.0,Male,Nurse,Jan 29 2025,5,9.8,3,Tap,Yes,Yes,No,25,6.0,1
+667,Mubende,Ituri,26.0,F,Teacher,May 25 2025,2,7.7,19,Well,No,Yes,No,28,45.9,3
+668,Kibali,Ituri,33.0,F,Farmer,08/05/2025,2,3.5,7,Borehole,Yes,No,No,19,43.0,11
+669,Lulenga,Ituri,,F,Nurse,2025-05-24,8,7.8,18,Tap,Yes,No,No,15,40.3,10
+670,Kasongo,Ituri,31.0,F,Farmer,2025-04-25,5,1.2,5,River,Yes,Yes,Yes,0,48.2,9
+671,Lulenga,Ituri,20.0,F,Student,15/02/2025,7,8.5,2,Tap,No,No,Yes,14,14.4,5
+672,Kibali,South Kivu,,male,Nurse,2025-02-03,5,8.9,3,Borehole,No,Yes,No,23,6.1,7
+673,Nyota,Ituri,40.0,Female,Teacher,2025-06-18,7,1.9,8,Borehole,Yes,No,No,29,12.5,3
+674,Kibali,North Kivu,62.0,Male,Student,12/03/2025,3,1.1,17,Tap,Yes,Yes,Yes,10,23.7,1
+675,Kasongo,North Kivu,46.0,F,Teacher,22/01/2025,2,3.7,0,Well,No,Yes,No,19,15.3,9
+676,Bwera,Ituri,10.0,Female,Student,2025-01-18,4,7.7,6,Tap,No,Yes,No,22,2.9,1
+677,Mubende,South Kivu,49.0,Female,Teacher,Jan 18 2025,6,9.0,17,Well,Yes,Yes,Yes,16,9.7,5
+678,Kasongo,Ituri,60.0,F,Student,06/06/2025,1,1.7,3,River,No,No,No,6,12.4,6
+679,Kibali,South Kivu,36.0,F,Student,2025-01-18,6,1.6,11,Borehole,No,Yes,Yes,11,41.7,12
+680,Lulenga,Ituri,52.0,Female,Teacher,Jun 12 2025,6,6.4,12,Borehole,Yes,Yes,Yes,4,6.2,4
+681,Lulenga,Ituri,49.0,Male,Teacher,17/05/2025,5,8.9,18,Well,No,Yes,Yes,4,28.8,12
+682,Kibali,North Kivu,42.0,M,Student,26/06/2025,4,5.7,14,Borehole,No,Yes,No,1,21.8,12
+683,Mubende,North Kivu,25.0,Female,Teacher,12/03/2025,6,8.0,6,River,Yes,Yes,Yes,7,30.3,10
+684,Mubende,Ituri,7.0,F,Teacher,Mar 27 2025,4,9.0,4,Borehole,No,No,Yes,8,22.4,8
+685,NYOTA,South Kivu,59.0,Male,Driver,Jan 31 2025,3,6.3,9,Tap,No,Yes,No,24,35.3,4
+686,Kasongo,Ituri,54.0,Female,Student,Jan 25 2025,7,,13,Well,No,No,Yes,28,25.9,11
+687,Mubende,South Kivu,31.0,M,Trader,2025-06-27,2,5.4,0,River,Yes,No,No,14,32.8,6
+688,Bwera,North Kivu,22.0,M,Teacher,Jun 23 2025,7,9.6,13,River,No,Yes,Yes,3,30.2,5
+689,Nyota,North Kivu,35.0,F,Teacher,May 11 2025,5,6.7,11,River,No,No,No,29,4.0,8
+690,Kasongo,South Kivu,60.0,F,Farmer,Jan 16 2025,7,3.3,16,River,Yes,Yes,No,4,18.4,4
+691,Lulenga,North Kivu,25.0,M,Nurse,Jan 07 2025,7,2.3,3,Borehole,Yes,Yes,No,15,14.2,8
+692,Lulenga,North Kivu,34.0,Male,Trader,Apr 11 2025,6,9.7,5,River,No,No,No,0,16.9,12
+693,Nyota,Ituri,13.0,M,Nurse,Feb 19 2025,7,6.5,10,Tap,Yes,Yes,Yes,11,14.4,7
+694,NYOTA,North Kivu,33.0,M,Driver,May 04 2025,7,2.9,6,Borehole,No,No,Yes,20,26.1,3
+695,Lulenga,South Kivu,30.0,Female,Student,18/01/2025,2,8.2,17,Well,No,Yes,Yes,10,28.8,8
+696,Kibali,South Kivu,,F,Nurse,12/06/2025,8,5.6,4,Borehole,No,No,No,15,15.0,10
+697,Lulenga,Ituri,32.0,Male,Trader,2025-01-28,7,1.8,8,River,Yes,Yes,Yes,3,31.0,5
+698,Mubende,South Kivu,45.0,F,Teacher,13/01/2025,4,2.0,17,Borehole,No,No,No,10,17.6,3
+699,Kasongo,South Kivu,51.0,Female,Student,May 06 2025,6,5.4,16,Tap,No,No,Yes,25,35.3,5
+700,Lulenga,North Kivu,,Male,Driver,Jun 03 2025,1,9.9,20,Tap,Yes,No,No,21,7.0,11
+701,Bwera,North Kivu,24.0,M,Nurse,2025-04-18,1,4.8,4,Borehole,Yes,Yes,Yes,1,20.8,11
+702,Bwera,North Kivu,12.0,Female,Farmer,2025-01-14,8,9.2,12,Well,Yes,Yes,No,24,35.8,11
+703,Kibali,South Kivu,11.0,Female,Student,May 27 2025,6,8.4,14,River,No,No,No,20,47.8,6
+704,Nyota,South Kivu,48.0,Male,Trader,2025-01-11,3,8.4,17,Borehole,Yes,Yes,Yes,22,0.6,2
+705,Kasongo,Ituri,27.0,M,Student,Mar 15 2025,5,3.3,9,Borehole,Yes,Yes,Yes,11,3.4,2
+706,Lulenga,South Kivu,37.0,F,Teacher,27/06/2025,8,6.4,12,Tap,No,Yes,Yes,8,34.5,8
+707,Kibali,North Kivu,30.0,Male,Nurse,2025-01-09,5,5.1,3,Well,Yes,No,Yes,17,18.8,12
+708,Nyota,North Kivu,21.0,M,Student,13/01/2025,1,2.1,13,River,Yes,No,Yes,12,21.2,6
+709,Kibali,North Kivu,33.0,Female,Teacher,2025-06-04,1,1.7,17,Well,Yes,No,No,0,18.1,1
+710,Bwera,Ituri,36.0,M,Teacher,2025-05-15,7,9.5,3,Well,No,No,Yes,26,33.6,6
+711,Nyota,South Kivu,18.0,M,Nurse,2025-02-06,2,6.3,19,Tap,No,Yes,No,11,1.0,4
+712,Kasongo,North Kivu,56.0,M,Driver,Jan 25 2025,4,6.7,18,River,Yes,No,Yes,8,45.7,1
+713,NYOTA,South Kivu,49.0,F,Trader,22/05/2025,4,,9,Borehole,No,No,Yes,0,6.5,10
+714,Lulenga,Ituri,39.0, MALE ,Student,11/05/2025,8,9.1,20,River,No,No,No,5,3.8,4
+715,Kasongo,Ituri,17.0,F,Nurse,2025-06-01,6,1.1,6,Borehole,Yes,Yes,No,24,21.4,10
+716,Lulenga,South Kivu,36.0,F,Teacher,25/03/2025,1,3.7,19,Borehole,Yes,Yes,Yes,25,24.6,6
+717,Nyota,Ituri,26.0,F,Trader,2025-04-15,5,2.1,17,Borehole,No,Yes,Yes,21,28.2,6
+718,Mubende,Ituri,36.0,Male,Nurse,13/02/2025,8,4.1,0,River,No,Yes,Yes,26,36.6,7
+719,Lulenga,Ituri,49.0,F,Trader,Mar 06 2025,2,7.2,15,River,No,Yes,No,25,21.8,1
+720,Kibali,Ituri,41.0,F,Driver,Jun 01 2025,6,7.1,17,Tap,Yes,No,No,18,14.1,8
+721,Nyota,North Kivu,50.0,M,Teacher,May 10 2025,8,5.0,6,Tap,No,No,Yes,6,40.0,12
+722,Bwera,Ituri,24.0,F,Farmer,Jan 11 2025,4,8.4,10,Well,Yes,Yes,Yes,8,42.9,2
+723,Nyota,South Kivu,32.0,M,Nurse,06/06/2025,3,3.9,2,Tap,No,No,No,5,29.3,7
+724,Mubende,South Kivu,47.0,Male,Driver,2025-04-27,3,4.3,7,Well,No,Yes,No,11,30.3,7
+725,Mubende,Ituri,50.0,Female,Nurse,2025-02-02,1,4.4,2,Tap,No,Yes,Yes,20,8.8,9
+726,Lulenga,North Kivu,51.0,F,Teacher,Jun 16 2025,7,4.9,16,Borehole,No,Yes,Yes,1,7.6,11
+727,Lulenga,Ituri,30.0,Male,Trader,2025-03-15,1,2.4,5,Borehole,No,Yes,No,16,1.8,7
+728,Bwera,North Kivu,46.0,M,Driver,2025-06-12,2,6.8,1,Tap,No,Yes,No,25,32.0,3
+729,Nyota,South Kivu,26.0,F,Teacher,Jan 04 2025,7,4.7,10,Well,Yes,Yes,No,13,15.9,10
+730,Nyota,North Kivu,31.0,M,Teacher,Jan 25 2025,8,7.1,9,River,Yes,No,No,22,30.5,2
+731,Kasongo,North Kivu,16.0,Male,Student,May 29 2025,3,9.9,14,River,Yes,Yes,No,25,23.0,10
+732,Lulenga,South Kivu,26.0,F,Farmer,29/03/2025,8,7.2,12,Tap,No,Yes,No,1,7.5,7
+733,Bwera,North Kivu,27.0,M,Driver,May 02 2025,8,5.5,20,Well,No,Yes,Yes,17,48.2,1
+734,Kibali,North Kivu,34.0,F,Teacher,2025-02-03,1,4.5,0,Well,No,Yes,No,26,2.4,5
+735,Kibali,Ituri,33.0,F,Teacher,2025-03-03,6,2.4,3,Borehole,No,No,Yes,11,1.7,11
+736,Mubende,Ituri,29.0,M,Nurse,2025-01-17,7,7.8,7,Tap,Yes,Yes,No,28,23.2,12
+737,Mubende,South Kivu,43.0,Female,Student,2025-06-29,3,2.0,4,Well,No,No,Yes,22,47.8,12
+738,Nyota,Ituri,30.0,Female,Farmer,05/05/2025,8,3.8,0,River,Yes,No,No,0,44.5,3
+739,Bwera,South Kivu,52.0,Female,Student,Jan 01 2025,7,9.9,1,Tap,No,No,Yes,15,14.8,6
+740,Lulenga,North Kivu,40.0,Female,Teacher,Jun 29 2025,2,9.7,11,Borehole,Yes,No,No,17,19.8,8
+741,Kibali,Ituri,11.0,Female,Driver,Jun 24 2025,2,5.9,6,Tap,No,No,No,18,8.1,6
+742,Kasongo,North Kivu,18.0,Male,Student,19/06/2025,1,6.0,7,Well,Yes,No,Yes,1,27.3,4
+743,NYOTA,North Kivu,44.0,Male,Trader,02/02/2025,6,5.0,13,Tap,No,Yes,No,7,15.5,6
+744,Bwera,Ituri,42.0,Female,Student,03/01/2025,6,3.3,18,Borehole,Yes,No,No,15,10.1,2
+745,Bwera,North Kivu,32.0,Male,Driver,Jun 01 2025,3,3.4,16,Well,No,No,No,4,48.3,9
+746,Kasongo,North Kivu,27.0,Female,Trader,Feb 17 2025,8,6.0,13,River,Yes,No,No,16,17.7,9
+747,Mubende,North Kivu,-1.0,Female,Driver,2025-01-10,3,5.0,3,Well,No,Yes,Yes,18,31.5,1
+748,Mubende,North Kivu,38.0,Female,Trader,2025-03-13,1,5.4,0,River,Yes,Yes,Yes,24,20.4,9
+749,Bwera,South Kivu,51.0,Male,Teacher,Feb 12 2025,5,6.6,7,River,No,Yes,No,28,10.5,1
+750,Bwera,North Kivu,64.0,Female,Driver,29/03/2025,7,4.6,14,Tap,No,No,No,3,2.5,6
+751,Kasongo,North Kivu,74.0,Male,Teacher,Jan 12 2025,8,3.0,15,Well,Yes,No,Yes,22,48.2,7
+752,Bwera,South Kivu,12.0,Female,Farmer,2025-05-02,2,9.2,8,Borehole,Yes,Yes,No,5,36.2,5
+753,Kibali,Ituri,51.0,M,Farmer,Feb 26 2025,4,2.2,10,River,No,Yes,Yes,11,39.6,12
+754,Lulenga,South Kivu,36.0,Male,Student,10/06/2025,2,2.1,11,Tap,Yes,Yes,No,26,39.8,1
+755,Lulenga,South Kivu,44.0,M,Nurse,Jan 28 2025,5,9.5,7,River,Yes,Yes,Yes,18,7.9,10
+756,,North Kivu,,Female,Trader,Jun 02 2025,4,5.2,3,River,Yes,No,Yes,5,49.1,1
+757,Mubende,Ituri,51.0,Male,Nurse,10/01/2025,3,6.3,15,Well,No,No,Yes,11,19.1,5
+758,Kibali,South Kivu,34.0,Female,Driver,Jan 06 2025,2,3.6,2,Well,No,Yes,No,25,10.6,2
+759,Kibali,North Kivu,26.0,M,Trader,2025-02-06,1,5.6,19,Well,No,No,No,18,24.9,11
+760,Kibali,South Kivu,55.0,F,Farmer,Jan 23 2025,6,6.2,17,Borehole,Yes,Yes,Yes,11,43.3,6
+761,Kasongo,South Kivu,34.0,Female,Student,22/06/2025,1,8.4,6,Borehole,No,No,Yes,21,38.3,12
+762, kibali ,North Kivu,39.0,F,Farmer,14/03/2025,8,6.2,10,Well,No,No,Yes,29,47.8,1
+763,Bwera,Ituri,32.0,Female,Nurse,2025-06-05,3,8.7,2,River,No,Yes,No,13,22.2,6
+764,kasongo,South Kivu,32.0,M,Teacher,02/06/2025,1,8.6,7,River,Yes,Yes,No,21,44.7,10
+765,Mubende,North Kivu,43.0,Female,Farmer,09/06/2025,3,6.6,14,Well,Yes,No,Yes,21,46.4,1
+766,Bwera,South Kivu,-9.0,Male,Student,2025-03-19,3,1.2,1,Borehole,Yes,No,Yes,2,24.1,8
+767,Kibali,North Kivu,51.0,Female,Trader,Jun 14 2025,6,7.2,10,River,No,No,No,15,7.2,2
+768,Kibali,Ituri,-6.0,Male,Driver,2025-02-21,5,3.7,3,Borehole,Yes,No,Yes,20,18.3,2
+769,Lulenga,South Kivu,25.0,Female,Driver,2025-04-26,1,2.9,6,Tap,Yes,Yes,Yes,3,47.9,8
+770,Mubende,South Kivu,47.0,Male,Trader,01/02/2025,4,1.1,14,River,Yes,Yes,Yes,0,49.9,12
+771,Lulenga,North Kivu,49.0,Female,Trader,2025-01-30,2,3.7,12,Well,Yes,Yes,No,26,1.2,4
+772,Bwera,Ituri,42.0,male,Student,18/06/2025,2,7.6,6,River,Yes,No,No,27,41.8,11
+773,Mubende,Ituri,25.0,F,Teacher,06/06/2025,7,7.8,13,Tap,No,Yes,Yes,2,38.6,2
+774,Lulenga,South Kivu,41.0,Female,Driver,2025-06-15,3,6.9,20,River,No,No,Yes,14,38.4,4
+775,Lulenga,North Kivu,40.0,M,Teacher,2025-06-29,2,1.8,16,River,No,Yes,Yes,1,24.6,7
+776,Mubende,South Kivu,51.0,F,Farmer,07/03/2025,5,1.7,2,Tap,Yes,No,No,10,20.7,9
+777,Lulenga,South Kivu,24.0,F,Student,May 20 2025,5,4.1,8,Well,No,No,Yes,4,6.0,6
+778,Mubende,South Kivu,,Female,Nurse,Feb 05 2025,1,8.3,20,Tap,No,Yes,No,16,47.4,9
+779,,South Kivu,6.0,Male,Student,2025-05-07,8,1.7,10,Well,Yes,No,No,24,25.3,4
+780,Nyota,South Kivu,38.0,M,Trader,May 11 2025,6,8.2,20,Tap,Yes,No,No,23,35.5,9
+781,Kibali,South Kivu,10.0,M,Student,17/06/2025,5,3.1,0,River,Yes,No,No,23,14.4,5
+782,Lulenga,North Kivu,,Male,Student,Jan 07 2025,3,8.2,14,Well,No,No,Yes,29,46.5,9
+783,Lulenga,North Kivu,47.0,F,Nurse,Apr 18 2025,1,3.9,3,Borehole,Yes,No,No,24,24.1,8
+784,Kibali,Ituri,32.0,F,Student,Feb 03 2025,6,3.0,19,Well,No,No,No,14,32.2,11
+785,Lulenga,South Kivu,35.0,F,Farmer,2025-04-09,7,4.2,16,River,Yes,Yes,No,2,32.6,1
+786,Bwera,North Kivu,39.0,M,Driver,Jun 25 2025,2,2.1,19,Tap,No,No,Yes,19,44.5,6
+787,Bwera,North Kivu,-10.0,Female,Farmer,May 31 2025,2,6.3,2,Well,No,Yes,No,14,31.4,3
+788,Kasongo,Ituri,37.0,Female,Nurse,2025-04-15,8,1.6,5,River,No,Yes,No,9,34.3,5
+789,Kasongo,South Kivu,47.0,Female,Nurse,07/02/2025,8,8.4,6,River,Yes,Yes,No,6,40.3,5
+790,Nyota,South Kivu,20.0,M,Trader,Mar 19 2025,7,6.0,3,Well,No,No,No,19,26.2,1
+791,Nyota,North Kivu,40.0,female,Student,2025-03-20,4,3.4,7,Well,Yes,No,Yes,23,25.1,7
+792,Lulenga,Ituri,27.0,Female,Nurse,30/05/2025,1,3.6,13,Borehole,No,No,No,1,7.1,5
+793,Mubende,South Kivu,27.0,F,Driver,Jun 20 2025,6,7.7,18,River,Yes,Yes,No,28,16.2,10
+794,Nyota,North Kivu,37.0,Female,Nurse,2025-01-10,4,1.0,20,Well,Yes,No,No,12,25.8,10
+795,Bwera,South Kivu,30.0,M,Farmer,Apr 22 2025,5,8.6,10,Tap,No,No,No,8,0.7,11
+796,Lulenga,South Kivu,37.0,M,Farmer,Feb 11 2025,4,3.2,15,Tap,No,No,Yes,21,37.2,11
+797,Nyota,North Kivu,25.0,M,Farmer,2025-05-29,4,4.2,2,Tap,Yes,Yes,Yes,19,13.9,8
+798,Bwera,Ituri,30.0,Male,Farmer,2025-04-14,5,8.6,9,River,Yes,No,No,2,16.0,1
+799,Mubende,Ituri,38.0,Female,Student,May 20 2025,2,4.9,15,Tap,Yes,No,No,18,45.5,12
+800,,South Kivu,37.0,Female,Trader,2025-06-04,6,4.4,13,Well,No,No,Yes,25,48.2,9
+801,Lulenga,South Kivu,,M,Nurse,13/03/2025,3,5.4,2,Borehole,Yes,Yes,Yes,8,19.7,9
+802,Mubende,South Kivu,26.0,Female,Student,2025-06-04,6,6.7,11,Borehole,Yes,No,Yes,22,35.3,6
+803,Bwera,North Kivu,49.0,Male,Teacher,03/01/2025,4,9.7,19,Well,Yes,Yes,Yes,17,38.2,4
+804,Kibali,North Kivu,53.0, MALE ,Trader,04/05/2025,3,9.6,18,Borehole,Yes,Yes,Yes,13,35.3,2
+805,Kasongo,North Kivu,25.0,M,Student,Jun 10 2025,5,,2,Borehole,No,Yes,Yes,21,32.4,7
+806,Kasongo,South Kivu,30.0,F,Student,Feb 11 2025,5,1.4,12,River,Yes,Yes,No,6,18.3,2
+807,,Ituri,35.0,F,Nurse,31/03/2025,6,4.9,17,Tap,No,No,No,8,23.2,11
+808,KASONGO,South Kivu,44.0,M,Farmer,2025-05-03,4,2.9,6,Tap,No,Yes,Yes,20,18.8,11
+809,Kasongo,North Kivu,27.0,Female,Nurse,May 23 2025,3,7.9,3,Well,Yes,Yes,No,12,21.1,6
+810,Bwera,Ituri,-9.0,Female,Nurse,2025-01-21,1,8.4,17,Tap,No,No,No,27,42.6,1
+811,Nyota,North Kivu,44.0,Female,Student,Apr 28 2025,4,5.3,6,Well,No,No,No,24,44.1,2
+812,Kasongo,North Kivu,,Male,Nurse,20/04/2025,2,2.9,17,River,Yes,Yes,Yes,24,34.1,5
+813,Mubende,South Kivu,11.0,F,Teacher,02/02/2025,7,2.2,19,Well,No,No,No,13,32.8,5
+814,Bwera,South Kivu,47.0,Female,Student,2025-03-18,1,7.6,13,Borehole,Yes,No,No,16,16.1,9
+815,Kibali,North Kivu,17.0,Female,Trader,27/03/2025,3,7.4,7,Well,No,Yes,Yes,24,10.4,5
+816,Kasongo,Ituri,59.0,M,Trader,Jan 30 2025,4,9.0,11,Well,No,Yes,No,9,14.7,7
+817,Lulenga,South Kivu,26.0,Female,Trader,Apr 03 2025,8,2.0,13,Borehole,Yes,Yes,Yes,17,26.0,9
+818,Kibali,South Kivu,32.0,Male,Student,2025-06-14,4,3.4,20,Well,Yes,Yes,No,22,41.9,2
+819,Nyota,Ituri,31.0,F,Student,24/06/2025,4,5.4,16,Well,Yes,No,No,10,20.5,7
+820,Mubende,South Kivu,20.0,F,Student,2025-06-07,7,5.8,6,Well,Yes,No,No,24,30.0,11
+821,Kibali,South Kivu,, MALE ,Student,22/04/2025,8,9.7,1,Borehole,Yes,No,No,21,26.2,3
+822,Kasongo,Ituri,31.0,Female,Trader,2025-05-04,1,7.1,0,Tap,No,No,No,14,15.9,1
+823,Lulenga,South Kivu,45.0,M,Nurse,17/01/2025,8,5.7,11,Tap,No,No,No,3,48.8,11
+824,Kibali,North Kivu,45.0,Female,Driver,2025-06-23,4,,19,Tap,Yes,No,No,3,1.3,2
+825,Kasongo,North Kivu,45.0,Female,Driver,2025-01-13,1,2.1,11,Well,No,Yes,Yes,22,13.6,6
+826,Kibali,Ituri,43.0,M,Teacher,Jan 07 2025,5,1.2,20,Tap,No,Yes,No,22,15.0,10
+827,Lulenga,Ituri,36.0,F,Student,May 18 2025,1,4.1,19,Tap,No,Yes,No,10,18.9,12
+828,Kibali,Ituri,58.0,Female,Farmer,Jun 20 2025,5,1.0,20,River,Yes,No,Yes,7,15.3,10
+829,Mubende,North Kivu,37.0,Male,Nurse,2025-03-24,4,8.6,19,Well,No,No,Yes,16,1.7,10
+830,Mubende,Ituri,-3.0,Female,Teacher,Mar 22 2025,6,9.1,0,Tap,No,No,No,29,39.3,8
+831,Nyota,South Kivu,31.0,Male,Student,01/06/2025,6,4.6,15,Tap,Yes,Yes,No,24,15.5,3
+832,Kibali,Ituri,57.0,Male,Farmer,Jan 19 2025,6,1.6,2,River,Yes,Yes,No,21,11.8,3
+833,Kasongo,South Kivu,33.0,M,Student,Jun 21 2025,2,7.7,2,Tap,No,Yes,Yes,20,24.0,7
+834,Nyota,North Kivu,10.0,Male,Teacher,26/05/2025,1,1.5,11,Well,Yes,No,No,7,47.9,9
+835,Bwera,North Kivu,35.0,Male,Nurse,29/05/2025,5,9.7,3,River,Yes,Yes,No,13,4.2,9
+836,Lulenga,Ituri,38.0,Female,Farmer,2025-04-18,3,4.3,12,River,No,Yes,Yes,19,11.7,6
+837,Bwera,Ituri,29.0,F,Farmer,2025-05-10,1,6.6,2,Borehole,Yes,No,Yes,4,39.2,4
+838,Kasongo,Ituri,30.0,F,Trader,05/03/2025,3,6.2,14,Well,No,Yes,No,5,7.8,4
+839,Lulenga,North Kivu,42.0,Female,Teacher,2025-01-27,7,,1,Well,No,Yes,Yes,11,33.9,9
+840,Kibali,Ituri,52.0,Female,Student,02/06/2025,4,3.3,18,River,No,No,No,6,17.6,8
+841,Nyota,South Kivu,31.0,Male,Nurse,08/04/2025,7,5.2,14,Tap,No,Yes,Yes,11,44.6,12
+842,Bwera,Ituri,41.0,F,Trader,May 19 2025,6,7.4,9,Borehole,Yes,No,No,9,3.6,7
+843,Kibali,South Kivu,22.0,F,Nurse,23/02/2025,8,2.2,6,Tap,Yes,No,No,23,47.9,9
+844,Lulenga,South Kivu,66.0,Female,Nurse,2025-02-05,1,5.8,9,Well,Yes,Yes,Yes,15,12.5,9
+845,Lulenga,Ituri,65.0,F,Nurse,20/05/2025,3,1.7,3,Tap,No,No,Yes,29,14.1,5
+846,Lulenga,North Kivu,35.0,M,Farmer,28/04/2025,1,8.3,11,Well,Yes,No,No,25,23.3,2
+847,Kasongo,Ituri,1.0,Male,Student,05/05/2025,3,1.4,5,River,No,No,Yes,14,8.7,11
+848,Mubende,North Kivu,58.0,Female,Trader,2025-04-07,2,5.0,1,River,Yes,No,Yes,11,10.9,5
+849,Lulenga,South Kivu,28.0,M,Trader,2025-05-16,7,9.6,3,Tap,Yes,Yes,No,6,10.2,7
+850,Bwera,Ituri,43.0,M,Driver,Jan 28 2025,7,9.6,2,Borehole,Yes,No,No,28,49.7,9
+851,Kasongo,South Kivu,11.0,F,Teacher,19/03/2025,4,4.9,18,Borehole,No,No,Yes,26,29.9,12
+852,Kibali,Ituri,41.0,Female,Trader,2025-06-04,7,1.7,4,Borehole,Yes,Yes,Yes,20,31.3,10
+853,Nyota,North Kivu,41.0,Male,Trader,Jan 26 2025,6,7.8,14,Well,No,Yes,Yes,20,8.5,11
+854, kibali ,North Kivu,35.0,M,Driver,12/01/2025,3,5.3,11,Tap,Yes,No,Yes,20,36.1,3
+855,Kasongo,South Kivu,45.0,Male,Teacher,Apr 10 2025,3,7.0,2,River,No,No,Yes,5,8.6,9
+856,Kibali,South Kivu,15.0,F,Trader,23/05/2025,7,6.1,0,Well,Yes,Yes,No,17,38.7,10
+857,Lulenga,South Kivu,30.0,Male,Trader,2025-03-25,6,1.1,9,River,Yes,Yes,No,4,18.2,12
+858,Nyota,Ituri,34.0,M,Driver,03/03/2025,2,9.3,10,Well,Yes,Yes,No,13,11.8,6
+859,Lulenga,North Kivu,16.0,Female,Teacher,29/06/2025,6,3.9,20,Borehole,No,Yes,No,21,42.5,6
+860,Nyota,Ituri,44.0,F,Student,30/05/2025,2,7.6,9,Well,Yes,No,No,8,5.2,6
+861,Mubende,North Kivu,28.0,M,Nurse,2025-06-20,1,5.3,20,River,No,Yes,No,27,33.3,11
+862,Mubende,North Kivu,34.0,Male,Farmer,16/06/2025,5,2.1,3,River,No,No,No,14,14.8,5
+863,Bwera,South Kivu,46.0,Female,Driver,May 09 2025,3,9.9,3,Tap,Yes,Yes,Yes,12,2.7,6
+864,Lulenga,North Kivu,32.0,Male,Farmer,2025-04-10,4,7.8,20,Well,No,No,Yes,2,18.9,1
+865,Bwera,South Kivu,56.0,F,Trader,16/02/2025,2,9.3,14,Well,Yes,Yes,Yes,20,47.6,11
+866,Nyota,North Kivu,25.0,F,Driver,2025-06-14,1,6.2,19,Tap,Yes,No,Yes,24,18.2,1
+867,Kasongo,South Kivu,24.0,F,Nurse,Jan 17 2025,8,6.1,8,Tap,No,No,Yes,4,18.2,7
+868,Kibali,South Kivu,46.0,M,Teacher,13/02/2025,3,6.9,13,Tap,No,No,No,2,12.4,12
+869,Kasongo,Ituri,35.0,M,Farmer,Jun 16 2025,2,3.0,14,Borehole,Yes,No,Yes,21,2.4,12
+870,Kibali,North Kivu,20.0,Female,Student,24/01/2025,7,1.3,2,Well,Yes,Yes,No,15,9.2,6
+871,Kasongo,North Kivu,28.0,F,Farmer,02/04/2025,3,9.6,12,Well,Yes,Yes,Yes,14,29.3,12
+872,Lulenga,South Kivu,45.0,F,Trader,07/05/2025,1,4.9,1,Tap,Yes,Yes,Yes,8,29.2,8
+873,KASONGO,Ituri,59.0,Male,Driver,Apr 03 2025,2,3.5,11,River,No,No,Yes,30,18.0,1
+874,Mubende,North Kivu,36.0,F,Teacher,29/03/2025,8,9.0,20,Borehole,No,No,No,2,47.3,10
+875,Kibali,North Kivu,32.0,F,Nurse,2025-01-10,3,8.0,10,Well,No,No,No,1,24.1,9
+876,Mubende,North Kivu,48.0,F,Teacher,Jan 03 2025,7,5.5,3,Well,Yes,Yes,No,6,10.6,7
+877,Kibali,South Kivu,16.0,male,Trader,Apr 18 2025,2,4.0,9,Tap,No,No,Yes,9,42.8,10
+878,Kibali,Ituri,40.0,M,Driver,May 10 2025,1,2.9,6,Well,No,No,Yes,25,4.0,5
+879,Nyota,North Kivu,-4.0,F,Student,22/05/2025,4,8.3,17,Well,Yes,Yes,Yes,9,41.9,8
+880,Lulenga,South Kivu,37.0,Male,Student,Jun 06 2025,5,4.0,5,Tap,Yes,Yes,Yes,28,34.8,2
+881, kibali ,South Kivu,45.0,Female,Driver,2025-05-20,7,2.4,12,Tap,Yes,Yes,No,9,43.9,11
+882,Lulenga,South Kivu,52.0,M,Nurse,02/05/2025,3,5.9,11,River,Yes,No,Yes,14,14.5,4
+883,Mubende,North Kivu,27.0,Male,Nurse,2025-02-03,1,2.2,11,Well,Yes,No,Yes,20,38.4,9
+884,Lulenga,Ituri,-5.0,M,Trader,Jun 04 2025,8,1.0,16,Well,Yes,Yes,Yes,5,21.1,8
+885,KASONGO,Ituri,24.0,F,Teacher,2025-01-07,3,9.8,13,River,No,Yes,No,12,11.7,1
+886,Nyota,Ituri,35.0,F,Nurse,2025-06-12,5,3.7,19,Tap,Yes,No,Yes,13,15.5,1
+887,Lulenga,Ituri,45.0,Female,Trader,11/02/2025,3,7.7,20,Borehole,Yes,No,No,8,42.5,2
+888,Mubende,Ituri,17.0,Female,Farmer,2025-02-01,8,4.8,2,Well,Yes,Yes,No,27,15.5,3
+889,Kasongo,North Kivu,52.0,M,Teacher,11/04/2025,6,8.4,19,Well,Yes,No,No,1,9.5,12
+890,Kibali,Ituri,20.0,F,Student,Jan 19 2025,8,4.3,11,Well,Yes,No,No,22,45.1,11
+891,Nyota,Ituri,26.0,Female,Nurse,May 03 2025,7,6.3,9,Borehole,Yes,Yes,No,20,33.2,5
+892,Nyota,South Kivu,56.0,Male,Teacher,Apr 13 2025,1,1.7,20,Tap,Yes,No,Yes,5,27.5,6
+893,kasongo,Ituri,22.0,M,Farmer,Mar 29 2025,2,8.0,13,Borehole,No,Yes,No,3,29.4,1
+894,Lulenga,North Kivu,42.0,M,Teacher,2025-06-22,4,9.6,12,Well,No,Yes,No,17,2.6,5
+895,Bwera,Ituri,,Male,Student,Jun 24 2025,7,3.7,0,River,No,No,Yes,28,35.9,5
+896,Kibali,North Kivu,12.0,M,Teacher,2025-04-19,3,7.8,17,Borehole,Yes,No,No,17,5.6,11
+897,,South Kivu,64.0,Female,Driver,2025-02-26,5,4.3,6,Tap,No,No,Yes,27,46.7,4
+898,Kibali,South Kivu,81.0,Male,Nurse,Jan 01 2025,3,8.4,18,Tap,No,Yes,Yes,0,35.0,5
+899,Kibali,North Kivu,30.0,Male,Student,2025-06-21,1,9.3,11,Tap,Yes,No,No,21,34.9,3
+900,Lulenga,North Kivu,61.0,F,Farmer,15/03/2025,1,7.6,14,River,No,No,Yes,29,43.2,4
+901,Kasongo,North Kivu,47.0,Male,Teacher,07/05/2025,6,2.8,11,Tap,Yes,Yes,No,20,17.6,3
+902,Mubende,South Kivu,25.0,F,Nurse,03/06/2025,7,4.0,16,Well,Yes,No,Yes,24,48.9,7
+903,Nyota,North Kivu,41.0,M,Farmer,Jun 18 2025,7,7.5,0,Tap,No,Yes,Yes,23,28.3,5
+904,Kibali,Ituri,46.0,male,Nurse,2025-02-12,6,9.5,9,River,No,No,Yes,27,25.1,9
+905,Nyota,South Kivu,18.0,F,Driver,24/04/2025,6,8.1,14,River,No,Yes,Yes,7,36.9,12
+906,Lulenga,North Kivu,29.0,M,Driver,Jun 05 2025,5,,2,Tap,No,Yes,Yes,17,1.7,5
+907,,South Kivu,12.0,M,Driver,12/04/2025,5,7.3,15,Well,Yes,Yes,No,22,40.9,12
+908,Kibali,Ituri,29.0,Male,Nurse,24/01/2025,2,5.9,4,Well,No,Yes,No,8,48.4,6
+909, kibali ,North Kivu,35.0,F,Teacher,2025-05-27,7,7.5,1,Tap,Yes,No,Yes,25,43.2,3
+910,Kasongo,South Kivu,25.0,Male,Farmer,09/01/2025,3,2.6,5,Borehole,No,Yes,Yes,23,40.1,4
+911,Bwera,North Kivu,2.0,M,Trader,25/01/2025,7,2.2,15,River,Yes,No,No,26,43.3,11
+912,Lulenga,North Kivu,51.0,Male,Trader,2025-04-21,1,2.4,12,Well,Yes,Yes,Yes,15,15.8,3
+913,Bwera,South Kivu,45.0,M,Nurse,Jan 09 2025,1,7.1,11,Tap,Yes,No,Yes,14,39.9,1
+914,Kibali,North Kivu,29.0,F,Nurse,Jun 05 2025,3,3.3,7,Tap,Yes,Yes,Yes,5,31.4,4
+915, kibali ,South Kivu,53.0,Male,Driver,Jan 12 2025,3,9.2,5,Tap,No,No,Yes,13,1.1,10
+916,Mubende,North Kivu,38.0,F,Nurse,Jun 27 2025,5,7.1,7,Well,Yes,No,No,24,3.1,9
+917,Mubende,South Kivu,8.0,Male,Farmer,Apr 10 2025,4,3.8,16,Well,Yes,No,Yes,22,18.0,3
+918,Mubende,North Kivu,41.0, FEMALE ,Driver,10/06/2025,8,6.6,15,River,No,Yes,No,24,17.0,5
+919,Mubende,South Kivu,25.0,Female,Farmer,27/03/2025,4,1.6,18,Well,Yes,Yes,Yes,26,39.3,12
+920,Mubende,South Kivu,58.0,F,Student,Mar 21 2025,8,3.6,17,Well,Yes,Yes,No,16,21.9,2
+921,Kibali,North Kivu,18.0,Female,Student,Apr 14 2025,3,1.5,8,Tap,No,No,No,15,19.0,2
+922,Nyota,South Kivu,53.0,M,Farmer,2025-03-02,6,9.5,10,Well,No,Yes,Yes,18,32.3,6
+923,Nyota,Ituri,-3.0,Female,Driver,2025-06-23,6,2.8,10,River,Yes,No,Yes,28,21.2,8
+924,Kibali,North Kivu,56.0,M,Student,2025-03-30,5,7.8,17,Well,No,Yes,No,22,5.5,2
+925,Kasongo,North Kivu,20.0,F,Trader,2025-04-13,6,4.9,7,Tap,No,No,No,23,49.0,10
+926,Kibali,North Kivu,20.0,F,Driver,11/06/2025,7,1.6,20,River,Yes,Yes,Yes,10,26.2,5
+927,Mubende,South Kivu,31.0,F,Student,18/05/2025,5,7.6,5,Well,No,Yes,Yes,11,35.4,12
+928,Bwera,Ituri,21.0,male,Trader,12/06/2025,5,4.8,15,Well,No,Yes,Yes,28,17.7,10
+929,Bwera,South Kivu,12.0,M,Teacher,08/05/2025,3,2.8,11,Well,No,Yes,Yes,7,24.4,6
+930,Lulenga,North Kivu,-10.0,Female,Farmer,01/03/2025,3,3.4,0,Well,Yes,No,Yes,8,14.7,4
+931,Mubende,Ituri,38.0,M,Farmer,2025-02-18,6,6.4,0,Well,No,Yes,No,23,4.3,9
+932,Mubende,Ituri,36.0,Female,Driver,24/02/2025,6,1.7,15,River,No,Yes,Yes,19,47.6,7
+933,Bwera,South Kivu,26.0,Female,Farmer,2025-04-08,8,,11,River,Yes,No,Yes,8,31.4,11
+934,Nyota,Ituri,30.0,F,Nurse,Jun 15 2025,8,6.8,11,Borehole,Yes,Yes,No,6,13.7,1
+935,Bwera,North Kivu,47.0,Female,Student,2025-06-13,3,7.4,20,Tap,Yes,Yes,Yes,28,30.7,3
+936,Nyota,North Kivu,17.0,Female,Trader,25/01/2025,6,3.8,9,Tap,No,Yes,Yes,12,13.9,11
+937,Nyota,South Kivu,50.0,M,Student,2025-03-25,8,9.5,13,Borehole,No,Yes,Yes,25,5.7,12
+938,Bwera,South Kivu,39.0,F,Nurse,2025-06-11,6,2.4,9,Well,No,No,No,0,47.3,4
+939,Bwera,North Kivu,43.0,Male,Farmer,02/03/2025,7,2.8,10,Well,No,Yes,No,20,29.6,7
+940,Nyota,South Kivu,40.0,Female,Farmer,08/05/2025,5,7.3,2,Borehole,Yes,No,No,8,34.2,6
+941,Bwera,Ituri,31.0,Female,Driver,09/06/2025,1,6.2,17,Tap,Yes,No,No,8,13.0,4
+942,Bwera,South Kivu,34.0,Male,Teacher,Feb 17 2025,6,5.1,7,River,Yes,Yes,Yes,3,47.9,10
+943,Kasongo,South Kivu,51.0,Female,Farmer,09/05/2025,8,2.7,16,Tap,Yes,No,Yes,5,33.8,5
+944,Mubende,Ituri,29.0,Male,Teacher,Apr 26 2025,8,9.8,8,Borehole,Yes,No,Yes,18,5.5,3
+945,Kasongo,South Kivu,34.0,Female,Driver,Mar 27 2025,8,1.8,6,River,Yes,Yes,Yes,3,37.5,9
+946,Lulenga,Ituri,32.0,Male,Teacher,2025-05-05,4,9.2,15,River,Yes,No,Yes,20,22.0,3
+947,Mubende,Ituri,28.0,M,Farmer,17/04/2025,7,7.5,1,Tap,Yes,No,Yes,12,0.9,5
+948,Kasongo,North Kivu,10.0,Female,Trader,Apr 28 2025,3,6.3,16,Tap,Yes,Yes,Yes,18,30.9,8
+949,Kibali,Ituri,15.0,Male,Student,Feb 18 2025,6,7.4,2,Tap,Yes,Yes,Yes,28,5.0,8
+950,Mubende,North Kivu,45.0,Female,Trader,Jun 30 2025,3,2.8,6,Borehole,No,No,Yes,16,43.9,8
+951,Mubende,South Kivu,23.0,F,Driver,14/03/2025,8,,15,River,Yes,Yes,No,23,12.8,7
+952,Kasongo,North Kivu,24.0,F,Driver,22/03/2025,6,1.6,15,Tap,No,No,No,15,23.2,11
+953,Mubende,South Kivu,45.0,Male,Farmer,2025-03-02,5,7.1,20,Tap,No,No,Yes,30,4.5,6
+954,Mubende,South Kivu,57.0,Female,Teacher,17/06/2025,4,9.6,7,Borehole,No,No,No,30,42.0,12
+955,Lulenga,North Kivu,42.0,Male,Nurse,2025-04-19,5,9.4,0,Tap,No,No,Yes,23,27.4,7
+956,Lulenga,North Kivu,42.0,M,Nurse,2025-05-20,7,2.8,3,River,Yes,Yes,No,21,31.0,10
+957,Nyota,Ituri,48.0,Male,Farmer,28/05/2025,5,5.7,2,Tap,No,No,Yes,11,3.9,5
+958,Nyota,Ituri,48.0,M,Nurse,Mar 10 2025,1,,2,River,No,No,Yes,17,46.1,3
+959,Mubende,Ituri,51.0, MALE ,Farmer,2025-02-08,4,3.4,13,Well,Yes,No,Yes,0,18.7,7
+960,Lulenga,South Kivu,70.0,M,Teacher,03/05/2025,2,9.1,0,Well,Yes,No,Yes,23,33.5,2
+961,Bwera,Ituri,31.0,F,Teacher,2025-05-22,2,6.7,7,Borehole,Yes,No,No,16,12.8,8
+962,Bwera,Ituri,56.0,Female,Student,13/06/2025,8,7.3,10,Well,No,No,Yes,29,21.7,1
+963,Kasongo,North Kivu,64.0,Male,Driver,Apr 14 2025,6,9.4,1,Well,No,No,No,20,3.7,1
+964,Kasongo,South Kivu,-2.0,F,Nurse,21/01/2025,6,8.4,3,Borehole,No,No,No,24,15.0,4
+965,Bwera,Ituri,29.0,F,Nurse,2025-03-18,5,3.7,7,Tap,Yes,No,No,17,25.4,6
+966,Mubende,South Kivu,34.0, FEMALE ,Farmer,Mar 14 2025,7,1.5,14,Tap,Yes,Yes,Yes,9,24.8,10
+967,Kasongo,South Kivu,27.0,F,Student,Jan 10 2025,3,6.9,16,Well,No,Yes,Yes,24,13.4,9
+968,Kibali,North Kivu,56.0,M,Driver,2025-02-21,7,2.4,13,Well,No,No,No,6,8.4,3
+969,Bwera,North Kivu,46.0,F,Driver,16/01/2025,7,8.3,7,Tap,Yes,Yes,Yes,19,34.4,5
+970,Mubende,Ituri,40.0,Male,Nurse,Jun 23 2025,5,2.0,13,Well,Yes,Yes,No,3,14.8,10
+971,Kasongo,Ituri,18.0,Female,Nurse,Apr 30 2025,3,5.6,13,Borehole,Yes,Yes,No,6,27.0,6
+972,Mubende,North Kivu,22.0,M,Student,20/03/2025,2,4.2,16,Tap,Yes,No,No,22,18.0,9
+973,Mubende,South Kivu,42.0,F,Driver,17/01/2025,8,3.8,4,Tap,Yes,No,No,16,45.7,10
+974,Kasongo,South Kivu,43.0,M,Trader,24/04/2025,8,9.6,9,River,No,Yes,No,11,16.7,11
+975,Bwera,North Kivu,36.0,Male,Teacher,03/04/2025,2,9.5,8,Well,Yes,Yes,Yes,22,43.9,1
+976,,North Kivu,1.0,M,Trader,Jun 18 2025,2,1.9,10,Borehole,Yes,Yes,No,19,19.9,8
+977,Bwera,Ituri,,Female,Nurse,2025-05-11,6,2.7,9,Tap,No,Yes,Yes,28,43.0,9
+978,Lulenga,South Kivu,79.0,F,Farmer,2025-02-02,3,7.1,17,River,No,Yes,No,28,42.0,5
+979,Kibali,South Kivu,41.0,F,Teacher,2025-04-20,2,5.0,13,Borehole,No,No,No,16,30.7,3
+980,Bwera,Ituri,-9.0, FEMALE ,Student,01/03/2025,3,2.4,9,Well,No,No,No,14,33.8,8
+981,Kasongo,Ituri,43.0,M,Nurse,02/03/2025,2,3.1,5,River,Yes,Yes,No,20,6.3,2
+982,Bwera,North Kivu,21.0,F,Driver,2025-02-19,3,2.5,16,Well,No,Yes,No,23,0.6,5
+983,Nyota,South Kivu,49.0,F,Trader,2025-04-16,3,5.6,17,Borehole,Yes,No,No,5,8.5,8
+984,Lulenga,South Kivu,48.0,F,Driver,06/03/2025,8,1.8,19,Well,Yes,No,No,5,1.4,2
+985,Bwera,South Kivu,24.0,F,Nurse,29/04/2025,6,1.9,4,River,Yes,No,No,5,11.5,3
+986,Mubende,Ituri,16.0,F,Farmer,Apr 14 2025,2,5.7,10,River,Yes,No,No,3,30.6,6
+987,Bwera,South Kivu,14.0,F,Farmer,09/06/2025,6,3.0,20,River,Yes,Yes,No,6,48.0,7
+988,Kasongo,Ituri,26.0,Female,Nurse,25/03/2025,2,6.5,2,River,No,Yes,No,23,28.1,9
+989,Kasongo,Ituri,11.0,Female,Farmer,26/04/2025,3,5.9,19,Well,Yes,No,Yes,2,35.0,12
+990,,South Kivu,6.0,Female,Farmer,15/05/2025,4,7.3,7,Borehole,Yes,No,Yes,30,9.0,7
+991,Kibali,Ituri,-4.0,Female,Nurse,2025-05-01,6,8.8,14,Well,Yes,No,Yes,4,31.8,1
+992,Kasongo,North Kivu,-10.0,Female,Student,Jan 27 2025,3,5.8,0,Borehole,No,Yes,No,21,6.2,6
+993,Kasongo,North Kivu,21.0,Male,Student,17/03/2025,5,4.0,18,Tap,Yes,No,No,5,7.6,8
+994,Nyota,South Kivu,38.0,Female,Nurse,Jan 24 2025,5,7.2,15,Borehole,Yes,Yes,No,12,10.7,3
+995,Mubende,North Kivu,47.0,F,Trader,22/04/2025,5,2.8,4,Tap,Yes,Yes,No,8,25.6,6
+996,Mubende,North Kivu,31.0,Male,Nurse,Apr 05 2025,6,4.8,18,River,Yes,No,No,14,1.4,2
+997,Nyota,North Kivu,74.0,Male,Farmer,2025-03-15,4,6.7,7,Borehole,Yes,Yes,Yes,1,34.6,5
+998,Bwera,Ituri,18.0,Male,Student,02/02/2025,5,3.3,1,Borehole,Yes,Yes,No,15,1.0,7
+999,Bwera,South Kivu,39.0,Male,Driver,Feb 13 2025,6,8.5,3,Tap,Yes,Yes,No,1,41.2,4
+1000,Lulenga,South Kivu,61.0,M,Driver,Feb 24 2025,6,8.6,1,Tap,Yes,Yes,No,15,24.5,3
+508,,North Kivu,49.0,M,Driver,19/03/2025,3,2.6,6,Borehole,No,Yes,No,7,34.9,8
+819,Nyota,Ituri,31.0,F,Student,24/06/2025,4,5.4,16,Well,Yes,No,No,10,20.5,7
+453,Nyota,North Kivu,59.0,F,Teacher,Apr 08 2025,1,6.6,6,Well,Yes,No,No,8,23.4,6
+369,Mubende,South Kivu,-7.0,Male,Farmer,08/02/2025,3,6.9,7,Borehole,No,Yes,No,26,14.0,1
+243,Bwera,Ituri,42.0,M,Trader,Feb 27 2025,4,7.4,7,Borehole,No,Yes,Yes,27,8.1,3
+930,Lulenga,North Kivu,-10.0,Female,Farmer,01/03/2025,3,3.4,0,Well,Yes,No,Yes,8,14.7,4
+263,Nyota,Ituri,13.0,Male,Teacher,Jan 15 2025,6,6.8,13,River,No,No,Yes,19,20.7,11
+811,Nyota,North Kivu,44.0,Female,Student,Apr 28 2025,4,5.3,6,Well,No,No,No,24,44.1,2
+319,Nyota,Ituri,36.0,M,Nurse,2025-04-24,1,9.5,10,Borehole,Yes,No,No,8,40.0,10
+50,Mubende,South Kivu,27.0,Male,Farmer,Jun 25 2025,5,5.6,15,Tap,No,Yes,Yes,0,11.7,3
+447,Nyota,Ituri,52.0,Male,Student,Feb 16 2025,1,8.3,9,Well,Yes,No,Yes,6,38.2,4
+143,Kibali,Ituri,38.0,F,Student,22/01/2025,4,1.7,13,Well,Yes,No,Yes,13,27.9,9
+969,Bwera,North Kivu,46.0,F,Driver,16/01/2025,7,8.3,7,Tap,Yes,Yes,Yes,19,34.4,5
+346,Kasongo,Ituri,,F,Teacher,07/01/2025,3,8.4,14,Well,Yes,No,Yes,24,17.7,2
+972,Mubende,North Kivu,22.0,M,Student,20/03/2025,2,4.2,16,Tap,Yes,No,No,22,18.0,9
+134,Nyota,South Kivu,13.0,M,Trader,Feb 26 2025,6,9.9,8,Borehole,Yes,No,No,30,37.8,12
+105,Nyota,North Kivu,56.0,Male,Trader,Jun 09 2025,8,5.5,3,Tap,Yes,Yes,No,22,42.9,1
+7,Kibali,South Kivu,19.0,Female,Nurse,23/05/2025,8,3.6,20,Borehole,Yes,Yes,Yes,10,18.6,3
+601,Kasongo,Ituri,34.0,F,Student,2025-03-10,6,4.9,9,Tap,Yes,No,Yes,14,36.6,5
+497,Nyota,North Kivu,53.0,F,Farmer,2025-03-16,8,5.7,0,Borehole,Yes,Yes,Yes,0,31.4,12
+703,Kibali,South Kivu,11.0,Female,Student,May 27 2025,6,8.4,14,River,No,No,No,20,47.8,6
+473,Nyota,North Kivu,16.0,M,Trader,20/02/2025,2,8.0,5,Tap,Yes,Yes,No,29,14.1,7
+599,Kibali,Ituri,42.0,M,Nurse,Jan 21 2025,2,5.1,14,River,No,Yes,Yes,17,24.4,3
+503,Kibali,South Kivu,18.0,Female,Student,18/06/2025,7,6.4,3,River,Yes,No,No,3,26.0,5
+434,Nyota,Ituri,40.0,F,Driver,2025-03-09,7,5.4,14,Well,Yes,No,Yes,10,33.5,5
